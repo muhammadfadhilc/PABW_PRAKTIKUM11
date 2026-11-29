@@ -1,0 +1,205 @@
+{
+  "id": "E-12",
+  "name": "E-12 Login Andi + token",
+  "method": "POST",
+  "url": {
+    "protocol": "http",
+    "port": "8011",
+    "path": [
+      "api",
+      "auth",
+      "login"
+    ],
+    "host": [
+      "127",
+      "0",
+      "0",
+      "1"
+    ],
+    "query": [],
+    "variable": []
+  },
+  "request": {
+    "description": {
+      "content": "Sesuai pengujian Modul 11.",
+      "type": "text/plain"
+    },
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "auth",
+        "login"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "header": [
+      {
+        "key": "Accept",
+        "value": "application/json"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "User-Agent",
+        "value": "PostmanRuntime/7.39.1",
+        "system": true
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache",
+        "system": true
+      },
+      {
+        "key": "Postman-Token",
+        "value": "88ca029f-ae9e-4769-9f33-aa7e8e0ac2e2",
+        "system": true
+      },
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011",
+        "system": true
+      },
+      {
+        "key": "Accept-Encoding",
+        "value": "gzip, deflate, br",
+        "system": true
+      },
+      {
+        "key": "Connection",
+        "value": "keep-alive",
+        "system": true
+      },
+      {
+        "key": "Content-Length",
+        "value": "63",
+        "system": true
+      }
+    ],
+    "method": "POST",
+    "body": {
+      "mode": "raw",
+      "raw": "{\n  \"email\": \"andi@example.com\",\n  \"password\": \"praktikum123\"\n}",
+      "options": {
+        "raw": {
+          "language": "json"
+        }
+      }
+    },
+    "auth": {
+      "type": "noauth",
+      "noauth": []
+    }
+  },
+  "status_http": 200,
+  "status_text": "OK",
+  "response_headers": [
+    {
+      "key": "Host",
+      "value": "127.0.0.1:8011"
+    },
+    {
+      "key": "Connection",
+      "value": "close"
+    },
+    {
+      "key": "X-Powered-By",
+      "value": "PHP/8.3.33"
+    },
+    {
+      "key": "Cache-Control",
+      "value": "no-cache, private"
+    },
+    {
+      "key": "Date",
+      "value": "Sat, 28 Nov 2026 13:11:02 GMT"
+    },
+    {
+      "key": "Content-Type",
+      "value": "application/json"
+    },
+    {
+      "key": "Vary",
+      "value": "Origin"
+    }
+  ],
+  "response_time_ms": 619,
+  "response_json": {
+    "message": "Login berhasil",
+    "token_type": "Bearer",
+    "access_token": "2|Bmf6jkOB682sF7wXMKg03YiyMtkcOGUJ4Phl3R4B069cb91c",
+    "user": {
+      "id": 2,
+      "name": "Andi Saputra",
+      "email": "andi@example.com"
+    }
+  },
+  "response_text": "{\"message\":\"Login berhasil\",\"token_type\":\"Bearer\",\"access_token\":\"2|Bmf6jkOB682sF7wXMKg03YiyMtkcOGUJ4Phl3R4B069cb91c\",\"user\":{\"id\":2,\"name\":\"Andi Saputra\",\"email\":\"andi@example.com\"}}",
+  "response_binary": null,
+  "response_bytes": 183,
+  "response_sha256": "8b7c621ef4371fa7a6e16f7d65e37ae3f43ab02f539305a1d124b71c5d590a00",
+  "assertions": [
+    {
+      "name": "HTTP 200",
+      "passed": true,
+      "error": null
+    }
+  ],
+  "result": "LULUS",
+  "source_collection_item": {
+    "id": "E-12",
+    "name": "E-12 Login Andi + token",
+    "project": "praktikum_laravel_707012500122",
+    "method": "POST",
+    "url_template": "http://127.0.0.1:8011/api/auth/login",
+    "request": {
+      "method": "POST",
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "url": "http://127.0.0.1:8011/api/auth/login",
+      "description": "Sesuai pengujian Modul 11.",
+      "auth": {
+        "type": "noauth"
+      },
+      "body": {
+        "mode": "raw",
+        "raw": "{\n  \"email\": \"andi@example.com\",\n  \"password\": \"praktikum123\"\n}",
+        "options": {
+          "raw": {
+            "language": "json"
+          }
+        }
+      }
+    },
+    "events": [
+      {
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test(\"HTTP 200\", function () { pm.expect([200]).to.include(pm.response.code); });",
+            "try { const j=pm.response.json(); if(j.access_token) pm.collectionVariables.set(\"andi_token\",j.access_token); } catch (e) {}"
+          ]
+        }
+      }
+    ]
+  }
+}

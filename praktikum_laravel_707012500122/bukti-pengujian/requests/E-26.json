@@ -1,0 +1,189 @@
+{
+  "id": "E-26",
+  "name": "E-26 Logout Budi 200",
+  "method": "POST",
+  "url": {
+    "protocol": "http",
+    "port": "8011",
+    "path": [
+      "api",
+      "auth",
+      "logout"
+    ],
+    "host": [
+      "127",
+      "0",
+      "0",
+      "1"
+    ],
+    "query": [],
+    "variable": []
+  },
+  "request": {
+    "description": {
+      "content": "Sesuai pengujian Modul 11.",
+      "type": "text/plain"
+    },
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "auth",
+        "logout"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "header": [
+      {
+        "key": "Accept",
+        "value": "application/json"
+      },
+      {
+        "key": "Authorization",
+        "value": "Bearer 1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+        "system": true
+      },
+      {
+        "key": "User-Agent",
+        "value": "PostmanRuntime/7.39.1",
+        "system": true
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache",
+        "system": true
+      },
+      {
+        "key": "Postman-Token",
+        "value": "0f4c61c9-6b6e-4234-8458-7cf6500c9738",
+        "system": true
+      },
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011",
+        "system": true
+      },
+      {
+        "key": "Accept-Encoding",
+        "value": "gzip, deflate, br",
+        "system": true
+      },
+      {
+        "key": "Connection",
+        "value": "keep-alive",
+        "system": true
+      },
+      {
+        "key": "Content-Length",
+        "value": "0",
+        "system": true
+      }
+    ],
+    "method": "POST",
+    "auth": {
+      "type": "bearer",
+      "bearer": [
+        {
+          "type": "string",
+          "value": "1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+          "key": "token"
+        }
+      ]
+    }
+  },
+  "status_http": 200,
+  "status_text": "OK",
+  "response_headers": [
+    {
+      "key": "Host",
+      "value": "127.0.0.1:8011"
+    },
+    {
+      "key": "Connection",
+      "value": "close"
+    },
+    {
+      "key": "X-Powered-By",
+      "value": "PHP/8.3.33"
+    },
+    {
+      "key": "Cache-Control",
+      "value": "no-cache, private"
+    },
+    {
+      "key": "Date",
+      "value": "Sat, 28 Nov 2026 13:11:11 GMT"
+    },
+    {
+      "key": "Content-Type",
+      "value": "application/json"
+    },
+    {
+      "key": "Vary",
+      "value": "Origin"
+    }
+  ],
+  "response_time_ms": 349,
+  "response_json": {
+    "message": "Logout berhasil"
+  },
+  "response_text": "{\"message\":\"Logout berhasil\"}",
+  "response_binary": null,
+  "response_bytes": 29,
+  "response_sha256": "dc40c5b6e21f5aa64e69afb306980007fd3251af6a6085905a054c8bc52252ac",
+  "assertions": [
+    {
+      "name": "HTTP 200",
+      "passed": true,
+      "error": null
+    }
+  ],
+  "result": "LULUS",
+  "source_collection_item": {
+    "id": "E-26",
+    "name": "E-26 Logout Budi 200",
+    "project": "praktikum_laravel_707012500122",
+    "method": "POST",
+    "url_template": "http://127.0.0.1:8011/api/auth/logout",
+    "request": {
+      "method": "POST",
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "url": "http://127.0.0.1:8011/api/auth/logout",
+      "description": "Sesuai pengujian Modul 11.",
+      "auth": {
+        "type": "bearer",
+        "bearer": [
+          {
+            "key": "token",
+            "value": "{{budi_token}}",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    "events": [
+      {
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test(\"HTTP 200\", function () { pm.expect([200]).to.include(pm.response.code); });"
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "id": "E-09",
+  "name": "E-09 POST artikel Budi 201",
+  "method": "POST",
+  "url": {
+    "protocol": "http",
+    "port": "8011",
+    "path": [
+      "api",
+      "posts"
+    ],
+    "host": [
+      "127",
+      "0",
+      "0",
+      "1"
+    ],
+    "query": [],
+    "variable": []
+  },
+  "request": {
+    "description": {
+      "content": "Sesuai pengujian Modul 11.",
+      "type": "text/plain"
+    },
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "posts"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "header": [
+      {
+        "key": "Accept",
+        "value": "application/json"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Authorization",
+        "value": "Bearer 1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+        "system": true
+      },
+      {
+        "key": "User-Agent",
+        "value": "PostmanRuntime/7.39.1",
+        "system": true
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache",
+        "system": true
+      },
+      {
+        "key": "Postman-Token",
+        "value": "6352c472-7068-429a-a277-a67ab453e5ae",
+        "system": true
+      },
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011",
+        "system": true
+      },
+      {
+        "key": "Accept-Encoding",
+        "value": "gzip, deflate, br",
+        "system": true
+      },
+      {
+        "key": "Connection",
+        "value": "keep-alive",
+        "system": true
+      },
+      {
+        "key": "Content-Length",
+        "value": "69",
+        "system": true
+      }
+    ],
+    "method": "POST",
+    "body": {
+      "mode": "raw",
+      "raw": "{\n  \"title\": \"Artikel Budi\",\n  \"content\": \"Isi artikel milik Budi.\"\n}",
+      "options": {
+        "raw": {
+          "language": "json"
+        }
+      }
+    },
+    "auth": {
+      "type": "bearer",
+      "bearer": [
+        {
+          "type": "string",
+          "value": "1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+          "key": "token"
+        }
+      ]
+    }
+  },
+  "status_http": 201,
+  "status_text": "Created",
+  "response_headers": [
+    {
+      "key": "Host",
+      "value": "127.0.0.1:8011"
+    },
+    {
+      "key": "Connection",
+      "value": "close"
+    },
+    {
+      "key": "X-Powered-By",
+      "value": "PHP/8.3.33"
+    },
+    {
+      "key": "Cache-Control",
+      "value": "no-cache, private"
+    },
+    {
+      "key": "Date",
+      "value": "Sat, 28 Nov 2026 13:11:00 GMT"
+    },
+    {
+      "key": "Content-Type",
+      "value": "application/json"
+    },
+    {
+      "key": "Vary",
+      "value": "Origin"
+    }
+  ],
+  "response_time_ms": 688,
+  "response_json": {
+    "title": "Artikel Budi",
+    "content": "Isi artikel milik Budi.",
+    "user_id": 1,
+    "updated_at": "2026-11-28T13:11:00.000000Z",
+    "created_at": "2026-11-28T13:11:00.000000Z",
+    "id": 1,
+    "file_url": null
+  },
+  "response_text": "{\"title\":\"Artikel Budi\",\"content\":\"Isi artikel milik Budi.\",\"user_id\":1,\"updated_at\":\"2026-11-28T13:11:00.000000Z\",\"created_at\":\"2026-11-28T13:11:00.000000Z\",\"id\":1,\"file_url\":null}",
+  "response_binary": null,
+  "response_bytes": 181,
+  "response_sha256": "0dc8370eb7dc648fe49e1d2907f0874884b25caa1efb76b47f437062f95dccc2",
+  "assertions": [
+    {
+      "name": "HTTP 201",
+      "passed": true,
+      "error": null
+    }
+  ],
+  "result": "LULUS",
+  "source_collection_item": {
+    "id": "E-09",
+    "name": "E-09 POST artikel Budi 201",
+    "project": "praktikum_laravel_707012500122",
+    "method": "POST",
+    "url_template": "http://127.0.0.1:8011/api/posts",
+    "request": {
+      "method": "POST",
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "url": "http://127.0.0.1:8011/api/posts",
+      "description": "Sesuai pengujian Modul 11.",
+      "auth": {
+        "type": "bearer",
+        "bearer": [
+          {
+            "key": "token",
+            "value": "{{budi_token}}",
+            "type": "string"
+          }
+        ]
+      },
+      "body": {
+        "mode": "raw",
+        "raw": "{\n  \"title\": \"Artikel Budi\",\n  \"content\": \"Isi artikel milik Budi.\"\n}",
+        "options": {
+          "raw": {
+            "language": "json"
+          }
+        }
+      }
+    },
+    "events": [
+      {
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test(\"HTTP 201\", function () { pm.expect([201]).to.include(pm.response.code); });",
+            "try { const j=pm.response.json(); if(j.id) pm.collectionVariables.set(\"post_id\",j.id); } catch (e) {}"
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "id": "E-07",
+  "name": "E-07 POST tanpa token 401",
+  "method": "POST",
+  "url": {
+    "protocol": "http",
+    "port": "8011",
+    "path": [
+      "api",
+      "posts"
+    ],
+    "host": [
+      "127",
+      "0",
+      "0",
+      "1"
+    ],
+    "query": [],
+    "variable": []
+  },
+  "request": {
+    "description": {
+      "content": "Sesuai pengujian Modul 11.",
+      "type": "text/plain"
+    },
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "posts"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "header": [
+      {
+        "key": "Accept",
+        "value": "application/json"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "User-Agent",
+        "value": "PostmanRuntime/7.39.1",
+        "system": true
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache",
+        "system": true
+      },
+      {
+        "key": "Postman-Token",
+        "value": "c911434d-bb5d-4051-9fb6-47e536fc6500",
+        "system": true
+      },
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011",
+        "system": true
+      },
+      {
+        "key": "Accept-Encoding",
+        "value": "gzip, deflate, br",
+        "system": true
+      },
+      {
+        "key": "Connection",
+        "value": "keep-alive",
+        "system": true
+      },
+      {
+        "key": "Content-Length",
+        "value": "69",
+        "system": true
+      }
+    ],
+    "method": "POST",
+    "body": {
+      "mode": "raw",
+      "raw": "{\n  \"title\": \"Artikel Budi\",\n  \"content\": \"Isi artikel milik Budi.\"\n}",
+      "options": {
+        "raw": {
+          "language": "json"
+        }
+      }
+    },
+    "auth": {
+      "type": "noauth",
+      "noauth": []
+    }
+  },
+  "status_http": 401,
+  "status_text": "Unauthorized",
+  "response_headers": [
+    {
+      "key": "Host",
+      "value": "127.0.0.1:8011"
+    },
+    {
+      "key": "Connection",
+      "value": "close"
+    },
+    {
+      "key": "X-Powered-By",
+      "value": "PHP/8.3.33"
+    },
+    {
+      "key": "Cache-Control",
+      "value": "no-cache, private"
+    },
+    {
+      "key": "Date",
+      "value": "Sat, 28 Nov 2026 13:10:58 GMT"
+    },
+    {
+      "key": "Content-Type",
+      "value": "application/json"
+    },
+    {
+      "key": "Vary",
+      "value": "Origin"
+    }
+  ],
+  "response_time_ms": 754,
+  "response_json": {
+    "message": "Unauthenticated."
+  },
+  "response_text": "{\"message\":\"Unauthenticated.\"}",
+  "response_binary": null,
+  "response_bytes": 30,
+  "response_sha256": "8031180d4d982a471ca97ef5a04e8d013d003c5c19e80d0a5f45401c4463ec27",
+  "assertions": [
+    {
+      "name": "HTTP 401",
+      "passed": true,
+      "error": null
+    }
+  ],
+  "result": "LULUS",
+  "source_collection_item": {
+    "id": "E-07",
+    "name": "E-07 POST tanpa token 401",
+    "project": "praktikum_laravel_707012500122",
+    "method": "POST",
+    "url_template": "http://127.0.0.1:8011/api/posts",
+    "request": {
+      "method": "POST",
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "url": "http://127.0.0.1:8011/api/posts",
+      "description": "Sesuai pengujian Modul 11.",
+      "auth": {
+        "type": "noauth"
+      },
+      "body": {
+        "mode": "raw",
+        "raw": "{\n  \"title\": \"Artikel Budi\",\n  \"content\": \"Isi artikel milik Budi.\"\n}",
+        "options": {
+          "raw": {
+            "language": "json"
+          }
+        }
+      }
+    },
+    "events": [
+      {
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test(\"HTTP 401\", function () { pm.expect([401]).to.include(pm.response.code); });"
+          ]
+        }
+      }
+    ]
+  }
+}

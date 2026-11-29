@@ -1,0 +1,240 @@
+{
+  "id": "E-20",
+  "name": "E-20 Upload tipe .ino ditolak 422",
+  "method": "POST",
+  "url": {
+    "protocol": "http",
+    "port": "8011",
+    "path": [
+      "api",
+      "posts"
+    ],
+    "host": [
+      "127",
+      "0",
+      "0",
+      "1"
+    ],
+    "query": [],
+    "variable": []
+  },
+  "request": {
+    "description": {
+      "content": "Pilih tests/fixtures/Arduino.ino pada field file.",
+      "type": "text/plain"
+    },
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "posts"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "header": [
+      {
+        "key": "Accept",
+        "value": "application/json"
+      },
+      {
+        "key": "Authorization",
+        "value": "Bearer 1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+        "system": true
+      },
+      {
+        "key": "User-Agent",
+        "value": "PostmanRuntime/7.39.1",
+        "system": true
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache",
+        "system": true
+      },
+      {
+        "key": "Postman-Token",
+        "value": "2927fe4c-df84-4cd7-a423-c177739d73b4",
+        "system": true
+      },
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011",
+        "system": true
+      },
+      {
+        "key": "Accept-Encoding",
+        "value": "gzip, deflate, br",
+        "system": true
+      },
+      {
+        "key": "Connection",
+        "value": "keep-alive",
+        "system": true
+      },
+      {
+        "key": "Content-Length",
+        "value": "484",
+        "system": true
+      }
+    ],
+    "method": "POST",
+    "body": {
+      "mode": "formdata",
+      "formdata": [
+        {
+          "key": "title",
+          "value": "Arduino",
+          "type": "text"
+        },
+        {
+          "key": "content",
+          "value": "nyoba arduino",
+          "type": "text"
+        },
+        {
+          "key": "file",
+          "type": "file",
+          "src": "C:/SEM 3 SIKC/PABW/praktikum_laravel_707012500122/storage/app/modul11-suite/source/praktikum_laravel_707012500122/postman/fixtures/Arduino.ino"
+        }
+      ]
+    },
+    "auth": {
+      "type": "bearer",
+      "bearer": [
+        {
+          "type": "string",
+          "value": "1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+          "key": "token"
+        }
+      ]
+    }
+  },
+  "status_http": 201,
+  "status_text": "Created",
+  "response_headers": [
+    {
+      "key": "Host",
+      "value": "127.0.0.1:8011"
+    },
+    {
+      "key": "Connection",
+      "value": "close"
+    },
+    {
+      "key": "X-Powered-By",
+      "value": "PHP/8.3.33"
+    },
+    {
+      "key": "Cache-Control",
+      "value": "no-cache, private"
+    },
+    {
+      "key": "Date",
+      "value": "Sat, 28 Nov 2026 13:11:07 GMT"
+    },
+    {
+      "key": "Content-Type",
+      "value": "application/json"
+    },
+    {
+      "key": "Vary",
+      "value": "Origin"
+    }
+  ],
+  "response_time_ms": 450,
+  "response_json": {
+    "title": "Arduino",
+    "content": "nyoba arduino",
+    "file_name": "Arduino.ino",
+    "user_id": 1,
+    "updated_at": "2026-11-28T13:11:07.000000Z",
+    "created_at": "2026-11-28T13:11:07.000000Z",
+    "id": 3,
+    "file_url": "http://127.0.0.1:8011/api/posts/3/file"
+  },
+  "response_text": "{\"title\":\"Arduino\",\"content\":\"nyoba arduino\",\"file_name\":\"Arduino.ino\",\"user_id\":1,\"updated_at\":\"2026-11-28T13:11:07.000000Z\",\"created_at\":\"2026-11-28T13:11:07.000000Z\",\"id\":3,\"file_url\":\"http:\\/\\/127.0.0.1:8011\\/api\\/posts\\/3\\/file\"}",
+  "response_binary": null,
+  "response_bytes": 234,
+  "response_sha256": "540c6fd11f3cad7ae4ad08f415180663c45e254364fc9fdd8065a48663cfbe07",
+  "assertions": [
+    {
+      "name": "HTTP 422",
+      "passed": false,
+      "error": {
+        "name": "AssertionError",
+        "index": 0,
+        "test": "HTTP 422",
+        "message": "expected [ 422 ] to include 201",
+        "stack": "AssertionError: expected [ 422 ] to include 201\n   at Object.eval sandbox-script.js:1:20)"
+      }
+    }
+  ],
+  "result": "GAGAL",
+  "source_collection_item": {
+    "id": "E-20",
+    "name": "E-20 Upload tipe .ino ditolak 422",
+    "project": "praktikum_laravel_707012500122",
+    "method": "POST",
+    "url_template": "http://127.0.0.1:8011/api/posts",
+    "request": {
+      "method": "POST",
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "url": "http://127.0.0.1:8011/api/posts",
+      "description": "Pilih tests/fixtures/Arduino.ino pada field file.",
+      "auth": {
+        "type": "bearer",
+        "bearer": [
+          {
+            "key": "token",
+            "value": "{{budi_token}}",
+            "type": "string"
+          }
+        ]
+      },
+      "body": {
+        "mode": "formdata",
+        "formdata": [
+          {
+            "key": "title",
+            "value": "Arduino",
+            "type": "text"
+          },
+          {
+            "key": "content",
+            "value": "nyoba arduino",
+            "type": "text"
+          },
+          {
+            "key": "file",
+            "type": "file",
+            "src": "C:/SEM 3 SIKC/PABW/praktikum_laravel_707012500122/storage/app/modul11-suite/source/praktikum_laravel_707012500122/postman/fixtures/Arduino.ino"
+          }
+        ]
+      }
+    },
+    "events": [
+      {
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test(\"HTTP 422\", function () { pm.expect([422]).to.include(pm.response.code); });"
+          ]
+        }
+      }
+    ]
+  }
+}

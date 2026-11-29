@@ -1,0 +1,232 @@
+{
+  "id": "E-21",
+  "name": "E-21 Upload file lebih 5 MB ditolak 422",
+  "method": "POST",
+  "url": {
+    "protocol": "http",
+    "port": "8011",
+    "path": [
+      "api",
+      "posts"
+    ],
+    "host": [
+      "127",
+      "0",
+      "0",
+      "1"
+    ],
+    "query": [],
+    "variable": []
+  },
+  "request": {
+    "description": {
+      "content": "Gunakan fixture besar > 5 MB atau buat sendiri.",
+      "type": "text/plain"
+    },
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "posts"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "header": [
+      {
+        "key": "Accept",
+        "value": "application/json"
+      },
+      {
+        "key": "Authorization",
+        "value": "Bearer 1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+        "system": true
+      },
+      {
+        "key": "User-Agent",
+        "value": "PostmanRuntime/7.39.1",
+        "system": true
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache",
+        "system": true
+      },
+      {
+        "key": "Postman-Token",
+        "value": "47503fe1-00c2-445c-a430-629108786645",
+        "system": true
+      },
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011",
+        "system": true
+      },
+      {
+        "key": "Accept-Encoding",
+        "value": "gzip, deflate, br",
+        "system": true
+      },
+      {
+        "key": "Connection",
+        "value": "keep-alive",
+        "system": true
+      },
+      {
+        "key": "Content-Length",
+        "value": "7677121",
+        "system": true
+      }
+    ],
+    "method": "POST",
+    "body": {
+      "mode": "formdata",
+      "formdata": [
+        {
+          "key": "title",
+          "value": "Ukuran Besar",
+          "type": "text"
+        },
+        {
+          "key": "content",
+          "value": "contoh file besar",
+          "type": "text"
+        },
+        {
+          "key": "file",
+          "type": "file",
+          "src": "C:/SEM 3 SIKC/PABW/praktikum_laravel_707012500122/storage/app/modul11-suite/source/praktikum_laravel_707012500122/postman/fixtures/file_lebih_5MB.png"
+        }
+      ]
+    },
+    "auth": {
+      "type": "bearer",
+      "bearer": [
+        {
+          "type": "string",
+          "value": "1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+          "key": "token"
+        }
+      ]
+    }
+  },
+  "status_http": 422,
+  "status_text": "Unprocessable Content",
+  "response_headers": [
+    {
+      "key": "Host",
+      "value": "127.0.0.1:8011"
+    },
+    {
+      "key": "Connection",
+      "value": "close"
+    },
+    {
+      "key": "X-Powered-By",
+      "value": "PHP/8.3.33"
+    },
+    {
+      "key": "Cache-Control",
+      "value": "no-cache, private"
+    },
+    {
+      "key": "Date",
+      "value": "Sat, 28 Nov 2026 13:11:09 GMT"
+    },
+    {
+      "key": "Content-Type",
+      "value": "application/json"
+    },
+    {
+      "key": "Vary",
+      "value": "Origin"
+    }
+  ],
+  "response_time_ms": 1052,
+  "response_json": {
+    "message": "Ukuran file maksimal 5 MB.",
+    "errors": {
+      "file": [
+        "Ukuran file maksimal 5 MB."
+      ]
+    }
+  },
+  "response_text": "{\"message\":\"Ukuran file maksimal 5 MB.\",\"errors\":{\"file\":[\"Ukuran file maksimal 5 MB.\"]}}",
+  "response_binary": null,
+  "response_bytes": 89,
+  "response_sha256": "d9f779d3f5b3044f74d015b3001b3637843f5ca9cac50cc86eb3352d0a383742",
+  "assertions": [
+    {
+      "name": "HTTP 422",
+      "passed": true,
+      "error": null
+    }
+  ],
+  "result": "LULUS",
+  "source_collection_item": {
+    "id": "E-21",
+    "name": "E-21 Upload file lebih 5 MB ditolak 422",
+    "project": "praktikum_laravel_707012500122",
+    "method": "POST",
+    "url_template": "http://127.0.0.1:8011/api/posts",
+    "request": {
+      "method": "POST",
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "url": "http://127.0.0.1:8011/api/posts",
+      "description": "Gunakan fixture besar > 5 MB atau buat sendiri.",
+      "auth": {
+        "type": "bearer",
+        "bearer": [
+          {
+            "key": "token",
+            "value": "{{budi_token}}",
+            "type": "string"
+          }
+        ]
+      },
+      "body": {
+        "mode": "formdata",
+        "formdata": [
+          {
+            "key": "title",
+            "value": "Ukuran Besar",
+            "type": "text"
+          },
+          {
+            "key": "content",
+            "value": "contoh file besar",
+            "type": "text"
+          },
+          {
+            "key": "file",
+            "type": "file",
+            "src": "C:/SEM 3 SIKC/PABW/praktikum_laravel_707012500122/storage/app/modul11-suite/source/praktikum_laravel_707012500122/postman/fixtures/file_lebih_5MB.png"
+          }
+        ]
+      }
+    },
+    "events": [
+      {
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test(\"HTTP 422\", function () { pm.expect([422]).to.include(pm.response.code); });"
+          ]
+        }
+      }
+    ]
+  }
+}

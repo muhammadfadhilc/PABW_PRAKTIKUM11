@@ -1,0 +1,186 @@
+{
+  "id": "E-16",
+  "name": "E-16 GET /auth/me Budi 200",
+  "method": "GET",
+  "url": {
+    "protocol": "http",
+    "port": "8011",
+    "path": [
+      "api",
+      "auth",
+      "me"
+    ],
+    "host": [
+      "127",
+      "0",
+      "0",
+      "1"
+    ],
+    "query": [],
+    "variable": []
+  },
+  "request": {
+    "description": {
+      "content": "Sesuai pengujian Modul 11.",
+      "type": "text/plain"
+    },
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "auth",
+        "me"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "header": [
+      {
+        "key": "Accept",
+        "value": "application/json"
+      },
+      {
+        "key": "Authorization",
+        "value": "Bearer 1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+        "system": true
+      },
+      {
+        "key": "User-Agent",
+        "value": "PostmanRuntime/7.39.1",
+        "system": true
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache",
+        "system": true
+      },
+      {
+        "key": "Postman-Token",
+        "value": "a4e4f13a-561e-4fbf-83e6-cf06b9e522bf",
+        "system": true
+      },
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011",
+        "system": true
+      },
+      {
+        "key": "Accept-Encoding",
+        "value": "gzip, deflate, br",
+        "system": true
+      },
+      {
+        "key": "Connection",
+        "value": "keep-alive",
+        "system": true
+      }
+    ],
+    "method": "GET",
+    "auth": {
+      "type": "bearer",
+      "bearer": [
+        {
+          "type": "string",
+          "value": "1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+          "key": "token"
+        }
+      ]
+    }
+  },
+  "status_http": 200,
+  "status_text": "OK",
+  "response_headers": [
+    {
+      "key": "Host",
+      "value": "127.0.0.1:8011"
+    },
+    {
+      "key": "Connection",
+      "value": "close"
+    },
+    {
+      "key": "X-Powered-By",
+      "value": "PHP/8.3.33"
+    },
+    {
+      "key": "Cache-Control",
+      "value": "no-cache, private"
+    },
+    {
+      "key": "Date",
+      "value": "Sat, 28 Nov 2026 13:11:04 GMT"
+    },
+    {
+      "key": "Content-Type",
+      "value": "application/json"
+    },
+    {
+      "key": "Vary",
+      "value": "Origin"
+    }
+  ],
+  "response_time_ms": 297,
+  "response_json": {
+    "id": 1,
+    "name": "Budi Santoso",
+    "email": "budi@example.com"
+  },
+  "response_text": "{\"id\":1,\"name\":\"Budi Santoso\",\"email\":\"budi@example.com\"}",
+  "response_binary": null,
+  "response_bytes": 57,
+  "response_sha256": "a65397b4eba58cb2b549eca5cc629f2c203ce277181e995d0c91979ca0187c6e",
+  "assertions": [
+    {
+      "name": "HTTP 200",
+      "passed": true,
+      "error": null
+    }
+  ],
+  "result": "LULUS",
+  "source_collection_item": {
+    "id": "E-16",
+    "name": "E-16 GET /auth/me Budi 200",
+    "project": "praktikum_laravel_707012500122",
+    "method": "GET",
+    "url_template": "http://127.0.0.1:8011/api/auth/me",
+    "request": {
+      "method": "GET",
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "url": "http://127.0.0.1:8011/api/auth/me",
+      "description": "Sesuai pengujian Modul 11.",
+      "auth": {
+        "type": "bearer",
+        "bearer": [
+          {
+            "key": "token",
+            "value": "{{budi_token}}",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    "events": [
+      {
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test(\"HTTP 200\", function () { pm.expect([200]).to.include(pm.response.code); });"
+          ]
+        }
+      }
+    ]
+  }
+}

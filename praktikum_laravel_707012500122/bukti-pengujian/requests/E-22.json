@@ -1,0 +1,246 @@
+{
+  "id": "E-22",
+  "name": "E-22 Ganti file POST _method PATCH 200",
+  "method": "POST",
+  "url": {
+    "protocol": "http",
+    "port": "8011",
+    "path": [
+      "api",
+      "posts",
+      "2"
+    ],
+    "host": [
+      "127",
+      "0",
+      "0",
+      "1"
+    ],
+    "query": [],
+    "variable": []
+  },
+  "request": {
+    "description": {
+      "content": "Sesuai pengujian Modul 11.",
+      "type": "text/plain"
+    },
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "posts",
+        "2"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "header": [
+      {
+        "key": "Accept",
+        "value": "application/json"
+      },
+      {
+        "key": "Authorization",
+        "value": "Bearer 1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+        "system": true
+      },
+      {
+        "key": "User-Agent",
+        "value": "PostmanRuntime/7.39.1",
+        "system": true
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache",
+        "system": true
+      },
+      {
+        "key": "Postman-Token",
+        "value": "2c9312a5-48ab-4b5d-9722-8e9373021c95",
+        "system": true
+      },
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011",
+        "system": true
+      },
+      {
+        "key": "Accept-Encoding",
+        "value": "gzip, deflate, br",
+        "system": true
+      },
+      {
+        "key": "Connection",
+        "value": "keep-alive",
+        "system": true
+      },
+      {
+        "key": "Content-Length",
+        "value": "2673",
+        "system": true
+      }
+    ],
+    "method": "POST",
+    "body": {
+      "mode": "formdata",
+      "formdata": [
+        {
+          "key": "_method",
+          "value": "PATCH",
+          "type": "text"
+        },
+        {
+          "key": "title",
+          "value": "gambar ganti",
+          "type": "text"
+        },
+        {
+          "key": "content",
+          "value": "gambar harus ganti ya",
+          "type": "text"
+        },
+        {
+          "key": "file",
+          "type": "file",
+          "src": "C:/SEM 3 SIKC/PABW/praktikum_laravel_707012500122/storage/app/modul11-suite/source/praktikum_laravel_707012500122/postman/fixtures/cover_kecil.png"
+        }
+      ]
+    },
+    "auth": {
+      "type": "bearer",
+      "bearer": [
+        {
+          "type": "string",
+          "value": "1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+          "key": "token"
+        }
+      ]
+    }
+  },
+  "status_http": 200,
+  "status_text": "OK",
+  "response_headers": [
+    {
+      "key": "Host",
+      "value": "127.0.0.1:8011"
+    },
+    {
+      "key": "Connection",
+      "value": "close"
+    },
+    {
+      "key": "X-Powered-By",
+      "value": "PHP/8.3.33"
+    },
+    {
+      "key": "Cache-Control",
+      "value": "no-cache, private"
+    },
+    {
+      "key": "Date",
+      "value": "Sat, 28 Nov 2026 13:11:09 GMT"
+    },
+    {
+      "key": "Content-Type",
+      "value": "application/json"
+    },
+    {
+      "key": "Vary",
+      "value": "Origin"
+    }
+  ],
+  "response_time_ms": 401,
+  "response_json": {
+    "id": 2,
+    "user_id": 1,
+    "title": "gambar ganti",
+    "content": "gambar harus ganti ya",
+    "created_at": "2026-11-28T13:11:05.000000Z",
+    "updated_at": "2026-11-28T13:11:09.000000Z",
+    "file_name": "cover_kecil.png",
+    "file_url": "http://127.0.0.1:8011/api/posts/2/file"
+  },
+  "response_text": "{\"id\":2,\"user_id\":1,\"title\":\"gambar ganti\",\"content\":\"gambar harus ganti ya\",\"created_at\":\"2026-11-28T13:11:05.000000Z\",\"updated_at\":\"2026-11-28T13:11:09.000000Z\",\"file_name\":\"cover_kecil.png\",\"file_url\":\"http:\\/\\/127.0.0.1:8011\\/api\\/posts\\/2\\/file\"}",
+  "response_binary": null,
+  "response_bytes": 251,
+  "response_sha256": "4e906805abe8aa27c12395391a09815800d25158cb19e9541a146ffaa2ad54fc",
+  "assertions": [
+    {
+      "name": "HTTP 200",
+      "passed": true,
+      "error": null
+    }
+  ],
+  "result": "LULUS",
+  "source_collection_item": {
+    "id": "E-22",
+    "name": "E-22 Ganti file POST _method PATCH 200",
+    "project": "praktikum_laravel_707012500122",
+    "method": "POST",
+    "url_template": "http://127.0.0.1:8011/api/posts/{{file_post_id}}",
+    "request": {
+      "method": "POST",
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "url": "http://127.0.0.1:8011/api/posts/{{file_post_id}}",
+      "description": "Sesuai pengujian Modul 11.",
+      "auth": {
+        "type": "bearer",
+        "bearer": [
+          {
+            "key": "token",
+            "value": "{{budi_token}}",
+            "type": "string"
+          }
+        ]
+      },
+      "body": {
+        "mode": "formdata",
+        "formdata": [
+          {
+            "key": "_method",
+            "value": "PATCH",
+            "type": "text"
+          },
+          {
+            "key": "title",
+            "value": "gambar ganti",
+            "type": "text"
+          },
+          {
+            "key": "content",
+            "value": "gambar harus ganti ya",
+            "type": "text"
+          },
+          {
+            "key": "file",
+            "type": "file",
+            "src": "C:/SEM 3 SIKC/PABW/praktikum_laravel_707012500122/storage/app/modul11-suite/source/praktikum_laravel_707012500122/postman/fixtures/cover_kecil.png"
+          }
+        ]
+      }
+    },
+    "events": [
+      {
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test(\"HTTP 200\", function () { pm.expect([200]).to.include(pm.response.code); });"
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "id": "E-17",
+  "name": "E-17 POST gambar JPG 201",
+  "method": "POST",
+  "url": {
+    "protocol": "http",
+    "port": "8011",
+    "path": [
+      "api",
+      "posts"
+    ],
+    "host": [
+      "127",
+      "0",
+      "0",
+      "1"
+    ],
+    "query": [],
+    "variable": []
+  },
+  "request": {
+    "description": {
+      "content": "Pada Body -> form-data, baris file harus Type: File dan pilih file tests/fixtures/cover_kecil.png",
+      "type": "text/plain"
+    },
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "posts"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "header": [
+      {
+        "key": "Accept",
+        "value": "application/json"
+      },
+      {
+        "key": "Authorization",
+        "value": "Bearer 1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+        "system": true
+      },
+      {
+        "key": "User-Agent",
+        "value": "PostmanRuntime/7.39.1",
+        "system": true
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache",
+        "system": true
+      },
+      {
+        "key": "Postman-Token",
+        "value": "388396f7-f829-4942-ad35-398732a86cff",
+        "system": true
+      },
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011",
+        "system": true
+      },
+      {
+        "key": "Accept-Encoding",
+        "value": "gzip, deflate, br",
+        "system": true
+      },
+      {
+        "key": "Connection",
+        "value": "keep-alive",
+        "system": true
+      },
+      {
+        "key": "Content-Length",
+        "value": "2562",
+        "system": true
+      }
+    ],
+    "method": "POST",
+    "body": {
+      "mode": "formdata",
+      "formdata": [
+        {
+          "key": "title",
+          "value": "ini ada gambar",
+          "type": "text"
+        },
+        {
+          "key": "content",
+          "value": "gambar dari gambarr",
+          "type": "text"
+        },
+        {
+          "key": "file",
+          "type": "file",
+          "src": "C:/SEM 3 SIKC/PABW/praktikum_laravel_707012500122/storage/app/modul11-suite/source/praktikum_laravel_707012500122/postman/fixtures/cover_kecil.png"
+        }
+      ]
+    },
+    "auth": {
+      "type": "bearer",
+      "bearer": [
+        {
+          "type": "string",
+          "value": "1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+          "key": "token"
+        }
+      ]
+    }
+  },
+  "status_http": 201,
+  "status_text": "Created",
+  "response_headers": [
+    {
+      "key": "Host",
+      "value": "127.0.0.1:8011"
+    },
+    {
+      "key": "Connection",
+      "value": "close"
+    },
+    {
+      "key": "X-Powered-By",
+      "value": "PHP/8.3.33"
+    },
+    {
+      "key": "Cache-Control",
+      "value": "no-cache, private"
+    },
+    {
+      "key": "Date",
+      "value": "Sat, 28 Nov 2026 13:11:05 GMT"
+    },
+    {
+      "key": "Content-Type",
+      "value": "application/json"
+    },
+    {
+      "key": "Vary",
+      "value": "Origin"
+    }
+  ],
+  "response_time_ms": 957,
+  "response_json": {
+    "title": "ini ada gambar",
+    "content": "gambar dari gambarr",
+    "file_name": "cover_kecil.png",
+    "user_id": 1,
+    "updated_at": "2026-11-28T13:11:05.000000Z",
+    "created_at": "2026-11-28T13:11:05.000000Z",
+    "id": 2,
+    "file_url": "http://127.0.0.1:8011/api/posts/2/file"
+  },
+  "response_text": "{\"title\":\"ini ada gambar\",\"content\":\"gambar dari gambarr\",\"file_name\":\"cover_kecil.png\",\"user_id\":1,\"updated_at\":\"2026-11-28T13:11:05.000000Z\",\"created_at\":\"2026-11-28T13:11:05.000000Z\",\"id\":2,\"file_url\":\"http:\\/\\/127.0.0.1:8011\\/api\\/posts\\/2\\/file\"}",
+  "response_binary": null,
+  "response_bytes": 251,
+  "response_sha256": "307cedfd8e96a4ece09d700eed8efa7aba808c80568fb6cfc5e650e200b68af7",
+  "assertions": [
+    {
+      "name": "HTTP 201",
+      "passed": true,
+      "error": null
+    }
+  ],
+  "result": "LULUS",
+  "source_collection_item": {
+    "id": "E-17",
+    "name": "E-17 POST gambar JPG 201",
+    "project": "praktikum_laravel_707012500122",
+    "method": "POST",
+    "url_template": "http://127.0.0.1:8011/api/posts",
+    "request": {
+      "method": "POST",
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "url": "http://127.0.0.1:8011/api/posts",
+      "description": "Pada Body -> form-data, baris file harus Type: File dan pilih file tests/fixtures/cover_kecil.png",
+      "auth": {
+        "type": "bearer",
+        "bearer": [
+          {
+            "key": "token",
+            "value": "{{budi_token}}",
+            "type": "string"
+          }
+        ]
+      },
+      "body": {
+        "mode": "formdata",
+        "formdata": [
+          {
+            "key": "title",
+            "value": "ini ada gambar",
+            "type": "text"
+          },
+          {
+            "key": "content",
+            "value": "gambar dari gambarr",
+            "type": "text"
+          },
+          {
+            "key": "file",
+            "type": "file",
+            "src": "C:/SEM 3 SIKC/PABW/praktikum_laravel_707012500122/storage/app/modul11-suite/source/praktikum_laravel_707012500122/postman/fixtures/cover_kecil.png"
+          }
+        ]
+      }
+    },
+    "events": [
+      {
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test(\"HTTP 201\", function () { pm.expect([201]).to.include(pm.response.code); });",
+            "try { const j=pm.response.json(); if(j.id) pm.collectionVariables.set(\"file_post_id\",j.id); } catch (e) {}"
+          ]
+        }
+      }
+    ]
+  }
+}

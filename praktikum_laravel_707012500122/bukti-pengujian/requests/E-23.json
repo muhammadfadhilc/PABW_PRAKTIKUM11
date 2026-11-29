@@ -1,0 +1,222 @@
+{
+  "id": "E-23",
+  "name": "E-23 Hapus lampiran PATCH 200",
+  "method": "PATCH",
+  "url": {
+    "protocol": "http",
+    "port": "8011",
+    "path": [
+      "api",
+      "posts",
+      "2"
+    ],
+    "host": [
+      "127",
+      "0",
+      "0",
+      "1"
+    ],
+    "query": [],
+    "variable": []
+  },
+  "request": {
+    "description": {
+      "content": "Sesuai pengujian Modul 11.",
+      "type": "text/plain"
+    },
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "posts",
+        "2"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "header": [
+      {
+        "key": "Accept",
+        "value": "application/json"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Authorization",
+        "value": "Bearer 1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+        "system": true
+      },
+      {
+        "key": "User-Agent",
+        "value": "PostmanRuntime/7.39.1",
+        "system": true
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache",
+        "system": true
+      },
+      {
+        "key": "Postman-Token",
+        "value": "f982391a-99fd-44e4-abab-81343745d159",
+        "system": true
+      },
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011",
+        "system": true
+      },
+      {
+        "key": "Accept-Encoding",
+        "value": "gzip, deflate, br",
+        "system": true
+      },
+      {
+        "key": "Connection",
+        "value": "keep-alive",
+        "system": true
+      },
+      {
+        "key": "Content-Length",
+        "value": "25",
+        "system": true
+      }
+    ],
+    "method": "PATCH",
+    "body": {
+      "mode": "raw",
+      "raw": "{\n  \"remove_file\": true\n}",
+      "options": {
+        "raw": {
+          "language": "json"
+        }
+      }
+    },
+    "auth": {
+      "type": "bearer",
+      "bearer": [
+        {
+          "type": "string",
+          "value": "1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+          "key": "token"
+        }
+      ]
+    }
+  },
+  "status_http": 200,
+  "status_text": "OK",
+  "response_headers": [
+    {
+      "key": "Host",
+      "value": "127.0.0.1:8011"
+    },
+    {
+      "key": "Connection",
+      "value": "close"
+    },
+    {
+      "key": "X-Powered-By",
+      "value": "PHP/8.3.33"
+    },
+    {
+      "key": "Cache-Control",
+      "value": "no-cache, private"
+    },
+    {
+      "key": "Date",
+      "value": "Sat, 28 Nov 2026 13:11:10 GMT"
+    },
+    {
+      "key": "Content-Type",
+      "value": "application/json"
+    },
+    {
+      "key": "Vary",
+      "value": "Origin"
+    }
+  ],
+  "response_time_ms": 455,
+  "response_json": {
+    "id": 2,
+    "user_id": 1,
+    "title": "gambar ganti",
+    "content": "gambar harus ganti ya",
+    "created_at": "2026-11-28T13:11:05.000000Z",
+    "updated_at": "2026-11-28T13:11:10.000000Z",
+    "file_name": null,
+    "file_url": null
+  },
+  "response_text": "{\"id\":2,\"user_id\":1,\"title\":\"gambar ganti\",\"content\":\"gambar harus ganti ya\",\"created_at\":\"2026-11-28T13:11:05.000000Z\",\"updated_at\":\"2026-11-28T13:11:10.000000Z\",\"file_name\":null,\"file_url\":null}",
+  "response_binary": null,
+  "response_bytes": 196,
+  "response_sha256": "29aff92e841ece14205f31c1cdd55b8ec2f5cd9728c56e2d95289da6b2bf5d82",
+  "assertions": [
+    {
+      "name": "HTTP 200",
+      "passed": true,
+      "error": null
+    }
+  ],
+  "result": "LULUS",
+  "source_collection_item": {
+    "id": "E-23",
+    "name": "E-23 Hapus lampiran PATCH 200",
+    "project": "praktikum_laravel_707012500122",
+    "method": "PATCH",
+    "url_template": "http://127.0.0.1:8011/api/posts/{{file_post_id}}",
+    "request": {
+      "method": "PATCH",
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "url": "http://127.0.0.1:8011/api/posts/{{file_post_id}}",
+      "description": "Sesuai pengujian Modul 11.",
+      "auth": {
+        "type": "bearer",
+        "bearer": [
+          {
+            "key": "token",
+            "value": "{{budi_token}}",
+            "type": "string"
+          }
+        ]
+      },
+      "body": {
+        "mode": "raw",
+        "raw": "{\n  \"remove_file\": true\n}",
+        "options": {
+          "raw": {
+            "language": "json"
+          }
+        }
+      }
+    },
+    "events": [
+      {
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test(\"HTTP 200\", function () { pm.expect([200]).to.include(pm.response.code); });"
+          ]
+        }
+      }
+    ]
+  }
+}

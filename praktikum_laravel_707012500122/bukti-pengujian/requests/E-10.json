@@ -1,0 +1,173 @@
+{
+  "id": "E-10",
+  "name": "E-10 GET detail artikel 200",
+  "method": "GET",
+  "url": {
+    "protocol": "http",
+    "port": "8011",
+    "path": [
+      "api",
+      "posts",
+      "1"
+    ],
+    "host": [
+      "127",
+      "0",
+      "0",
+      "1"
+    ],
+    "query": [],
+    "variable": []
+  },
+  "request": {
+    "description": {
+      "content": "Sesuai pengujian Modul 11.",
+      "type": "text/plain"
+    },
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "posts",
+        "1"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "header": [
+      {
+        "key": "Accept",
+        "value": "application/json"
+      },
+      {
+        "key": "User-Agent",
+        "value": "PostmanRuntime/7.39.1",
+        "system": true
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache",
+        "system": true
+      },
+      {
+        "key": "Postman-Token",
+        "value": "f7c38d0b-50dd-4b10-aadd-f6f91c473822",
+        "system": true
+      },
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011",
+        "system": true
+      },
+      {
+        "key": "Accept-Encoding",
+        "value": "gzip, deflate, br",
+        "system": true
+      },
+      {
+        "key": "Connection",
+        "value": "keep-alive",
+        "system": true
+      }
+    ],
+    "method": "GET",
+    "auth": {
+      "type": "noauth",
+      "noauth": []
+    }
+  },
+  "status_http": 200,
+  "status_text": "OK",
+  "response_headers": [
+    {
+      "key": "Host",
+      "value": "127.0.0.1:8011"
+    },
+    {
+      "key": "Connection",
+      "value": "close"
+    },
+    {
+      "key": "X-Powered-By",
+      "value": "PHP/8.3.33"
+    },
+    {
+      "key": "Cache-Control",
+      "value": "no-cache, private"
+    },
+    {
+      "key": "Date",
+      "value": "Sat, 28 Nov 2026 13:11:01 GMT"
+    },
+    {
+      "key": "Content-Type",
+      "value": "application/json"
+    },
+    {
+      "key": "Vary",
+      "value": "Origin"
+    }
+  ],
+  "response_time_ms": 292,
+  "response_json": {
+    "id": 1,
+    "user_id": 1,
+    "title": "Artikel Budi",
+    "content": "Isi artikel milik Budi.",
+    "created_at": "2026-11-28T13:11:00.000000Z",
+    "updated_at": "2026-11-28T13:11:00.000000Z",
+    "file_name": null,
+    "file_url": null
+  },
+  "response_text": "{\"id\":1,\"user_id\":1,\"title\":\"Artikel Budi\",\"content\":\"Isi artikel milik Budi.\",\"created_at\":\"2026-11-28T13:11:00.000000Z\",\"updated_at\":\"2026-11-28T13:11:00.000000Z\",\"file_name\":null,\"file_url\":null}",
+  "response_binary": null,
+  "response_bytes": 198,
+  "response_sha256": "08ef45489114399f8a0a6b54295e5f0321ba0fe4903609b224400a7727928262",
+  "assertions": [
+    {
+      "name": "HTTP 200",
+      "passed": true,
+      "error": null
+    }
+  ],
+  "result": "LULUS",
+  "source_collection_item": {
+    "id": "E-10",
+    "name": "E-10 GET detail artikel 200",
+    "project": "praktikum_laravel_707012500122",
+    "method": "GET",
+    "url_template": "http://127.0.0.1:8011/api/posts/{{post_id}}",
+    "request": {
+      "method": "GET",
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        }
+      ],
+      "url": "http://127.0.0.1:8011/api/posts/{{post_id}}",
+      "description": "Sesuai pengujian Modul 11.",
+      "auth": {
+        "type": "noauth"
+      }
+    },
+    "events": [
+      {
+        "listen": "test",
+        "script": {
+          "type": "text/javascript",
+          "exec": [
+            "pm.test(\"HTTP 200\", function () { pm.expect([200]).to.include(pm.response.code); });"
+          ]
+        }
+      }
+    ]
+  }
+}

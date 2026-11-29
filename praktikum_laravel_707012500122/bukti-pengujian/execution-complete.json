@@ -1,0 +1,5393 @@
+[
+  {
+    "id": "E-01",
+    "name": "E-01 GET daftar post publik",
+    "method": "GET",
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "posts"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "request": {
+      "description": {
+        "content": "Sesuai pengujian Modul 11.",
+        "type": "text/plain"
+      },
+      "url": {
+        "protocol": "http",
+        "port": "8011",
+        "path": [
+          "api",
+          "posts"
+        ],
+        "host": [
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        "query": [],
+        "variable": []
+      },
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "User-Agent",
+          "value": "PostmanRuntime/7.39.1",
+          "system": true
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache",
+          "system": true
+        },
+        {
+          "key": "Postman-Token",
+          "value": "8900c526-ac87-45c9-a6b4-7f610989adb7",
+          "system": true
+        },
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8011",
+          "system": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "system": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "system": true
+        }
+      ],
+      "method": "GET",
+      "auth": {
+        "type": "noauth",
+        "noauth": []
+      }
+    },
+    "status_http": 200,
+    "status_text": "OK",
+    "response_headers": [
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011"
+      },
+      {
+        "key": "Connection",
+        "value": "close"
+      },
+      {
+        "key": "X-Powered-By",
+        "value": "PHP/8.3.33"
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache, private"
+      },
+      {
+        "key": "Date",
+        "value": "Sat, 28 Nov 2026 13:10:53 GMT"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Vary",
+        "value": "Origin"
+      }
+    ],
+    "response_time_ms": 2649,
+    "response_json": [],
+    "response_text": "[]",
+    "response_binary": null,
+    "response_bytes": 2,
+    "response_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "assertions": [
+      {
+        "name": "HTTP 200",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "result": "LULUS",
+    "source_collection_item": {
+      "id": "E-01",
+      "name": "E-01 GET daftar post publik",
+      "project": "praktikum_laravel_707012500122",
+      "method": "GET",
+      "url_template": "http://127.0.0.1:8011/api/posts",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:8011/api/posts",
+        "description": "Sesuai pengujian Modul 11.",
+        "auth": {
+          "type": "noauth"
+        }
+      },
+      "events": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", function () { pm.expect([200]).to.include(pm.response.code); });"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "E-02",
+    "name": "E-02 GET post tidak ada 404",
+    "method": "GET",
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "posts",
+        "9999"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "request": {
+      "description": {
+        "content": "Sesuai pengujian Modul 11.",
+        "type": "text/plain"
+      },
+      "url": {
+        "protocol": "http",
+        "port": "8011",
+        "path": [
+          "api",
+          "posts",
+          "9999"
+        ],
+        "host": [
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        "query": [],
+        "variable": []
+      },
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "User-Agent",
+          "value": "PostmanRuntime/7.39.1",
+          "system": true
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache",
+          "system": true
+        },
+        {
+          "key": "Postman-Token",
+          "value": "3da47346-c55e-4c09-8edd-84e7ddb00ea4",
+          "system": true
+        },
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8011",
+          "system": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "system": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "system": true
+        }
+      ],
+      "method": "GET",
+      "auth": {
+        "type": "noauth",
+        "noauth": []
+      }
+    },
+    "status_http": 404,
+    "status_text": "Not Found",
+    "response_headers": [
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011"
+      },
+      {
+        "key": "Connection",
+        "value": "close"
+      },
+      {
+        "key": "X-Powered-By",
+        "value": "PHP/8.3.33"
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache, private"
+      },
+      {
+        "key": "Date",
+        "value": "Sat, 28 Nov 2026 13:10:53 GMT"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Vary",
+        "value": "Origin"
+      }
+    ],
+    "response_time_ms": 371,
+    "response_json": {
+      "message": "Post tidak ditemukan"
+    },
+    "response_text": "{\n    \"message\": \"Post tidak ditemukan\"\n}",
+    "response_binary": null,
+    "response_bytes": 41,
+    "response_sha256": "8e07a6727710b22d71fe39ef2e40b150c1ab61eef0870f831432f19087dddd12",
+    "assertions": [
+      {
+        "name": "HTTP 404",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "result": "LULUS",
+    "source_collection_item": {
+      "id": "E-02",
+      "name": "E-02 GET post tidak ada 404",
+      "project": "praktikum_laravel_707012500122",
+      "method": "GET",
+      "url_template": "http://127.0.0.1:8011/api/posts/9999",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:8011/api/posts/9999",
+        "description": "Sesuai pengujian Modul 11.",
+        "auth": {
+          "type": "noauth"
+        }
+      },
+      "events": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 404\", function () { pm.expect([404]).to.include(pm.response.code); });"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "E-03",
+    "name": "E-03 POST register Budi 201",
+    "method": "POST",
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "auth",
+        "register"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "request": {
+      "description": {
+        "content": "Sesuai pengujian Modul 11.",
+        "type": "text/plain"
+      },
+      "url": {
+        "protocol": "http",
+        "port": "8011",
+        "path": [
+          "api",
+          "auth",
+          "register"
+        ],
+        "host": [
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        "query": [],
+        "variable": []
+      },
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "key": "User-Agent",
+          "value": "PostmanRuntime/7.39.1",
+          "system": true
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache",
+          "system": true
+        },
+        {
+          "key": "Postman-Token",
+          "value": "40b066dc-6610-497f-90b0-a62aefd3d734",
+          "system": true
+        },
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8011",
+          "system": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "system": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "system": true
+        },
+        {
+          "key": "Content-Length",
+          "value": "89",
+          "system": true
+        }
+      ],
+      "method": "POST",
+      "body": {
+        "mode": "raw",
+        "raw": "{\n  \"name\": \"Budi Santoso\",\n  \"email\": \"budi@example.com\",\n  \"password\": \"praktikum123\"\n}",
+        "options": {
+          "raw": {
+            "language": "json"
+          }
+        }
+      },
+      "auth": {
+        "type": "noauth",
+        "noauth": []
+      }
+    },
+    "status_http": 201,
+    "status_text": "Created",
+    "response_headers": [
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011"
+      },
+      {
+        "key": "Connection",
+        "value": "close"
+      },
+      {
+        "key": "X-Powered-By",
+        "value": "PHP/8.3.33"
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache, private"
+      },
+      {
+        "key": "Date",
+        "value": "Sat, 28 Nov 2026 13:10:55 GMT"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Vary",
+        "value": "Origin"
+      }
+    ],
+    "response_time_ms": 1923,
+    "response_json": {
+      "message": "Registrasi berhasil",
+      "user": {
+        "id": 1,
+        "name": "Budi Santoso",
+        "email": "budi@example.com"
+      }
+    },
+    "response_text": "{\"message\":\"Registrasi berhasil\",\"user\":{\"id\":1,\"name\":\"Budi Santoso\",\"email\":\"budi@example.com\"}}",
+    "response_binary": null,
+    "response_bytes": 98,
+    "response_sha256": "a4afa5c449bdbfe9f566073691b575493bb624bab6f8d479e875da71ef05c300",
+    "assertions": [
+      {
+        "name": "HTTP 201",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "result": "LULUS",
+    "source_collection_item": {
+      "id": "E-03",
+      "name": "E-03 POST register Budi 201",
+      "project": "praktikum_laravel_707012500122",
+      "method": "POST",
+      "url_template": "http://127.0.0.1:8011/api/auth/register",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:8011/api/auth/register",
+        "description": "Sesuai pengujian Modul 11.",
+        "auth": {
+          "type": "noauth"
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Budi Santoso\",\n  \"email\": \"budi@example.com\",\n  \"password\": \"praktikum123\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "events": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 201\", function () { pm.expect([201]).to.include(pm.response.code); });"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "E-04",
+    "name": "E-04 Register email duplikat 409",
+    "method": "POST",
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "auth",
+        "register"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "request": {
+      "description": {
+        "content": "Sesuai pengujian Modul 11.",
+        "type": "text/plain"
+      },
+      "url": {
+        "protocol": "http",
+        "port": "8011",
+        "path": [
+          "api",
+          "auth",
+          "register"
+        ],
+        "host": [
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        "query": [],
+        "variable": []
+      },
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "key": "User-Agent",
+          "value": "PostmanRuntime/7.39.1",
+          "system": true
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache",
+          "system": true
+        },
+        {
+          "key": "Postman-Token",
+          "value": "078d8d60-d3f4-4431-8abf-1954ec5b602c",
+          "system": true
+        },
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8011",
+          "system": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "system": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "system": true
+        },
+        {
+          "key": "Content-Length",
+          "value": "89",
+          "system": true
+        }
+      ],
+      "method": "POST",
+      "body": {
+        "mode": "raw",
+        "raw": "{\n  \"name\": \"Budi Santoso\",\n  \"email\": \"budi@example.com\",\n  \"password\": \"praktikum123\"\n}",
+        "options": {
+          "raw": {
+            "language": "json"
+          }
+        }
+      },
+      "auth": {
+        "type": "noauth",
+        "noauth": []
+      }
+    },
+    "status_http": 409,
+    "status_text": "Conflict",
+    "response_headers": [
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011"
+      },
+      {
+        "key": "Connection",
+        "value": "close"
+      },
+      {
+        "key": "X-Powered-By",
+        "value": "PHP/8.3.33"
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache, private"
+      },
+      {
+        "key": "Date",
+        "value": "Sat, 28 Nov 2026 13:10:56 GMT"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Vary",
+        "value": "Origin"
+      }
+    ],
+    "response_time_ms": 325,
+    "response_json": {
+      "message": "Email sudah terdaftar"
+    },
+    "response_text": "{\"message\":\"Email sudah terdaftar\"}",
+    "response_binary": null,
+    "response_bytes": 35,
+    "response_sha256": "5a912e5c85343edce6c822375f6844ec778bc77ed094fa7abe4e0713f3b46ed8",
+    "assertions": [
+      {
+        "name": "HTTP 409",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "result": "LULUS",
+    "source_collection_item": {
+      "id": "E-04",
+      "name": "E-04 Register email duplikat 409",
+      "project": "praktikum_laravel_707012500122",
+      "method": "POST",
+      "url_template": "http://127.0.0.1:8011/api/auth/register",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:8011/api/auth/register",
+        "description": "Sesuai pengujian Modul 11.",
+        "auth": {
+          "type": "noauth"
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Budi Santoso\",\n  \"email\": \"budi@example.com\",\n  \"password\": \"praktikum123\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "events": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 409\", function () { pm.expect([409]).to.include(pm.response.code); });"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "E-05",
+    "name": "E-05 Login password salah 401",
+    "method": "POST",
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "auth",
+        "login"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "request": {
+      "description": {
+        "content": "Sesuai pengujian Modul 11.",
+        "type": "text/plain"
+      },
+      "url": {
+        "protocol": "http",
+        "port": "8011",
+        "path": [
+          "api",
+          "auth",
+          "login"
+        ],
+        "host": [
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        "query": [],
+        "variable": []
+      },
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "key": "User-Agent",
+          "value": "PostmanRuntime/7.39.1",
+          "system": true
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache",
+          "system": true
+        },
+        {
+          "key": "Postman-Token",
+          "value": "70ce8361-df61-455d-aebc-476f4132db0a",
+          "system": true
+        },
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8011",
+          "system": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "system": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "system": true
+        },
+        {
+          "key": "Content-Length",
+          "value": "56",
+          "system": true
+        }
+      ],
+      "method": "POST",
+      "body": {
+        "mode": "raw",
+        "raw": "{\n  \"email\": \"budi@example.com\",\n  \"password\": \"salah\"\n}",
+        "options": {
+          "raw": {
+            "language": "json"
+          }
+        }
+      },
+      "auth": {
+        "type": "noauth",
+        "noauth": []
+      }
+    },
+    "status_http": 401,
+    "status_text": "Unauthorized",
+    "response_headers": [
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011"
+      },
+      {
+        "key": "Connection",
+        "value": "close"
+      },
+      {
+        "key": "X-Powered-By",
+        "value": "PHP/8.3.33"
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache, private"
+      },
+      {
+        "key": "Date",
+        "value": "Sat, 28 Nov 2026 13:10:57 GMT"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Vary",
+        "value": "Origin"
+      }
+    ],
+    "response_time_ms": 565,
+    "response_json": {
+      "message": "Email atau password salah"
+    },
+    "response_text": "{\"message\":\"Email atau password salah\"}",
+    "response_binary": null,
+    "response_bytes": 39,
+    "response_sha256": "8a44339d3cd33c53b88215c79726a3377fce098a79db7bcb26ce2854035877c1",
+    "assertions": [
+      {
+        "name": "HTTP 401",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "result": "LULUS",
+    "source_collection_item": {
+      "id": "E-05",
+      "name": "E-05 Login password salah 401",
+      "project": "praktikum_laravel_707012500122",
+      "method": "POST",
+      "url_template": "http://127.0.0.1:8011/api/auth/login",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:8011/api/auth/login",
+        "description": "Sesuai pengujian Modul 11.",
+        "auth": {
+          "type": "noauth"
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"budi@example.com\",\n  \"password\": \"salah\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "events": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 401\", function () { pm.expect([401]).to.include(pm.response.code); });"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "E-06",
+    "name": "E-06 Login Budi 200 + token",
+    "method": "POST",
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "auth",
+        "login"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "request": {
+      "description": {
+        "content": "Sesuai pengujian Modul 11.",
+        "type": "text/plain"
+      },
+      "url": {
+        "protocol": "http",
+        "port": "8011",
+        "path": [
+          "api",
+          "auth",
+          "login"
+        ],
+        "host": [
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        "query": [],
+        "variable": []
+      },
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "key": "User-Agent",
+          "value": "PostmanRuntime/7.39.1",
+          "system": true
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache",
+          "system": true
+        },
+        {
+          "key": "Postman-Token",
+          "value": "aa057829-5e14-42cf-b2e6-e790f4bd5eb0",
+          "system": true
+        },
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8011",
+          "system": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "system": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "system": true
+        },
+        {
+          "key": "Content-Length",
+          "value": "63",
+          "system": true
+        }
+      ],
+      "method": "POST",
+      "body": {
+        "mode": "raw",
+        "raw": "{\n  \"email\": \"budi@example.com\",\n  \"password\": \"praktikum123\"\n}",
+        "options": {
+          "raw": {
+            "language": "json"
+          }
+        }
+      },
+      "auth": {
+        "type": "noauth",
+        "noauth": []
+      }
+    },
+    "status_http": 200,
+    "status_text": "OK",
+    "response_headers": [
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011"
+      },
+      {
+        "key": "Connection",
+        "value": "close"
+      },
+      {
+        "key": "X-Powered-By",
+        "value": "PHP/8.3.33"
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache, private"
+      },
+      {
+        "key": "Date",
+        "value": "Sat, 28 Nov 2026 13:10:57 GMT"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Vary",
+        "value": "Origin"
+      }
+    ],
+    "response_time_ms": 751,
+    "response_json": {
+      "message": "Login berhasil",
+      "token_type": "Bearer",
+      "access_token": "1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+      "user": {
+        "id": 1,
+        "name": "Budi Santoso",
+        "email": "budi@example.com"
+      }
+    },
+    "response_text": "{\"message\":\"Login berhasil\",\"token_type\":\"Bearer\",\"access_token\":\"1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190\",\"user\":{\"id\":1,\"name\":\"Budi Santoso\",\"email\":\"budi@example.com\"}}",
+    "response_binary": null,
+    "response_bytes": 183,
+    "response_sha256": "0721a0932942becc6af73ff0ad5672b83a624b9795086030f004f9d8c9f26f2c",
+    "assertions": [
+      {
+        "name": "HTTP 200",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "result": "LULUS",
+    "source_collection_item": {
+      "id": "E-06",
+      "name": "E-06 Login Budi 200 + token",
+      "project": "praktikum_laravel_707012500122",
+      "method": "POST",
+      "url_template": "http://127.0.0.1:8011/api/auth/login",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:8011/api/auth/login",
+        "description": "Sesuai pengujian Modul 11.",
+        "auth": {
+          "type": "noauth"
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"budi@example.com\",\n  \"password\": \"praktikum123\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "events": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", function () { pm.expect([200]).to.include(pm.response.code); });",
+              "try { const j=pm.response.json(); if(j.access_token) pm.collectionVariables.set(\"budi_token\",j.access_token); } catch (e) {}"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "E-07",
+    "name": "E-07 POST tanpa token 401",
+    "method": "POST",
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "posts"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "request": {
+      "description": {
+        "content": "Sesuai pengujian Modul 11.",
+        "type": "text/plain"
+      },
+      "url": {
+        "protocol": "http",
+        "port": "8011",
+        "path": [
+          "api",
+          "posts"
+        ],
+        "host": [
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        "query": [],
+        "variable": []
+      },
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "key": "User-Agent",
+          "value": "PostmanRuntime/7.39.1",
+          "system": true
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache",
+          "system": true
+        },
+        {
+          "key": "Postman-Token",
+          "value": "c911434d-bb5d-4051-9fb6-47e536fc6500",
+          "system": true
+        },
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8011",
+          "system": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "system": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "system": true
+        },
+        {
+          "key": "Content-Length",
+          "value": "69",
+          "system": true
+        }
+      ],
+      "method": "POST",
+      "body": {
+        "mode": "raw",
+        "raw": "{\n  \"title\": \"Artikel Budi\",\n  \"content\": \"Isi artikel milik Budi.\"\n}",
+        "options": {
+          "raw": {
+            "language": "json"
+          }
+        }
+      },
+      "auth": {
+        "type": "noauth",
+        "noauth": []
+      }
+    },
+    "status_http": 401,
+    "status_text": "Unauthorized",
+    "response_headers": [
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011"
+      },
+      {
+        "key": "Connection",
+        "value": "close"
+      },
+      {
+        "key": "X-Powered-By",
+        "value": "PHP/8.3.33"
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache, private"
+      },
+      {
+        "key": "Date",
+        "value": "Sat, 28 Nov 2026 13:10:58 GMT"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Vary",
+        "value": "Origin"
+      }
+    ],
+    "response_time_ms": 754,
+    "response_json": {
+      "message": "Unauthenticated."
+    },
+    "response_text": "{\"message\":\"Unauthenticated.\"}",
+    "response_binary": null,
+    "response_bytes": 30,
+    "response_sha256": "8031180d4d982a471ca97ef5a04e8d013d003c5c19e80d0a5f45401c4463ec27",
+    "assertions": [
+      {
+        "name": "HTTP 401",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "result": "LULUS",
+    "source_collection_item": {
+      "id": "E-07",
+      "name": "E-07 POST tanpa token 401",
+      "project": "praktikum_laravel_707012500122",
+      "method": "POST",
+      "url_template": "http://127.0.0.1:8011/api/posts",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:8011/api/posts",
+        "description": "Sesuai pengujian Modul 11.",
+        "auth": {
+          "type": "noauth"
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Artikel Budi\",\n  \"content\": \"Isi artikel milik Budi.\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "events": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 401\", function () { pm.expect([401]).to.include(pm.response.code); });"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "E-08",
+    "name": "E-08 POST title kosong 422",
+    "method": "POST",
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "posts"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "request": {
+      "description": {
+        "content": "Sesuai pengujian Modul 11.",
+        "type": "text/plain"
+      },
+      "url": {
+        "protocol": "http",
+        "port": "8011",
+        "path": [
+          "api",
+          "posts"
+        ],
+        "host": [
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        "query": [],
+        "variable": []
+      },
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "key": "Authorization",
+          "value": "Bearer 1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+          "system": true
+        },
+        {
+          "key": "User-Agent",
+          "value": "PostmanRuntime/7.39.1",
+          "system": true
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache",
+          "system": true
+        },
+        {
+          "key": "Postman-Token",
+          "value": "123229ee-251d-436d-a20c-dd5df9b458be",
+          "system": true
+        },
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8011",
+          "system": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "system": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "system": true
+        },
+        {
+          "key": "Content-Length",
+          "value": "46",
+          "system": true
+        }
+      ],
+      "method": "POST",
+      "body": {
+        "mode": "raw",
+        "raw": "{\n  \"title\": \"\",\n  \"content\": \"Isi artikel.\"\n}",
+        "options": {
+          "raw": {
+            "language": "json"
+          }
+        }
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": [
+          {
+            "type": "string",
+            "value": "1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+            "key": "token"
+          }
+        ]
+      }
+    },
+    "status_http": 422,
+    "status_text": "Unprocessable Content",
+    "response_headers": [
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011"
+      },
+      {
+        "key": "Connection",
+        "value": "close"
+      },
+      {
+        "key": "X-Powered-By",
+        "value": "PHP/8.3.33"
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache, private"
+      },
+      {
+        "key": "Date",
+        "value": "Sat, 28 Nov 2026 13:11:00 GMT"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Vary",
+        "value": "Origin"
+      }
+    ],
+    "response_time_ms": 1124,
+    "response_json": {
+      "message": "The title field is required.",
+      "errors": {
+        "title": [
+          "The title field is required."
+        ]
+      }
+    },
+    "response_text": "{\"message\":\"The title field is required.\",\"errors\":{\"title\":[\"The title field is required.\"]}}",
+    "response_binary": null,
+    "response_bytes": 94,
+    "response_sha256": "0187d680254ea73daba185bfdc77c6f6a44dffd5b4f8714ee2b868bb6cb9c3c8",
+    "assertions": [
+      {
+        "name": "HTTP 422",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "result": "LULUS",
+    "source_collection_item": {
+      "id": "E-08",
+      "name": "E-08 POST title kosong 422",
+      "project": "praktikum_laravel_707012500122",
+      "method": "POST",
+      "url_template": "http://127.0.0.1:8011/api/posts",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:8011/api/posts",
+        "description": "Sesuai pengujian Modul 11.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{budi_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"\",\n  \"content\": \"Isi artikel.\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "events": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 422\", function () { pm.expect([422]).to.include(pm.response.code); });"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "E-09",
+    "name": "E-09 POST artikel Budi 201",
+    "method": "POST",
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "posts"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "request": {
+      "description": {
+        "content": "Sesuai pengujian Modul 11.",
+        "type": "text/plain"
+      },
+      "url": {
+        "protocol": "http",
+        "port": "8011",
+        "path": [
+          "api",
+          "posts"
+        ],
+        "host": [
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        "query": [],
+        "variable": []
+      },
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "key": "Authorization",
+          "value": "Bearer 1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+          "system": true
+        },
+        {
+          "key": "User-Agent",
+          "value": "PostmanRuntime/7.39.1",
+          "system": true
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache",
+          "system": true
+        },
+        {
+          "key": "Postman-Token",
+          "value": "6352c472-7068-429a-a277-a67ab453e5ae",
+          "system": true
+        },
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8011",
+          "system": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "system": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "system": true
+        },
+        {
+          "key": "Content-Length",
+          "value": "69",
+          "system": true
+        }
+      ],
+      "method": "POST",
+      "body": {
+        "mode": "raw",
+        "raw": "{\n  \"title\": \"Artikel Budi\",\n  \"content\": \"Isi artikel milik Budi.\"\n}",
+        "options": {
+          "raw": {
+            "language": "json"
+          }
+        }
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": [
+          {
+            "type": "string",
+            "value": "1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+            "key": "token"
+          }
+        ]
+      }
+    },
+    "status_http": 201,
+    "status_text": "Created",
+    "response_headers": [
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011"
+      },
+      {
+        "key": "Connection",
+        "value": "close"
+      },
+      {
+        "key": "X-Powered-By",
+        "value": "PHP/8.3.33"
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache, private"
+      },
+      {
+        "key": "Date",
+        "value": "Sat, 28 Nov 2026 13:11:00 GMT"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Vary",
+        "value": "Origin"
+      }
+    ],
+    "response_time_ms": 688,
+    "response_json": {
+      "title": "Artikel Budi",
+      "content": "Isi artikel milik Budi.",
+      "user_id": 1,
+      "updated_at": "2026-11-28T13:11:00.000000Z",
+      "created_at": "2026-11-28T13:11:00.000000Z",
+      "id": 1,
+      "file_url": null
+    },
+    "response_text": "{\"title\":\"Artikel Budi\",\"content\":\"Isi artikel milik Budi.\",\"user_id\":1,\"updated_at\":\"2026-11-28T13:11:00.000000Z\",\"created_at\":\"2026-11-28T13:11:00.000000Z\",\"id\":1,\"file_url\":null}",
+    "response_binary": null,
+    "response_bytes": 181,
+    "response_sha256": "0dc8370eb7dc648fe49e1d2907f0874884b25caa1efb76b47f437062f95dccc2",
+    "assertions": [
+      {
+        "name": "HTTP 201",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "result": "LULUS",
+    "source_collection_item": {
+      "id": "E-09",
+      "name": "E-09 POST artikel Budi 201",
+      "project": "praktikum_laravel_707012500122",
+      "method": "POST",
+      "url_template": "http://127.0.0.1:8011/api/posts",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:8011/api/posts",
+        "description": "Sesuai pengujian Modul 11.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{budi_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Artikel Budi\",\n  \"content\": \"Isi artikel milik Budi.\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "events": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 201\", function () { pm.expect([201]).to.include(pm.response.code); });",
+              "try { const j=pm.response.json(); if(j.id) pm.collectionVariables.set(\"post_id\",j.id); } catch (e) {}"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "E-10",
+    "name": "E-10 GET detail artikel 200",
+    "method": "GET",
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "posts",
+        "1"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "request": {
+      "description": {
+        "content": "Sesuai pengujian Modul 11.",
+        "type": "text/plain"
+      },
+      "url": {
+        "protocol": "http",
+        "port": "8011",
+        "path": [
+          "api",
+          "posts",
+          "1"
+        ],
+        "host": [
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        "query": [],
+        "variable": []
+      },
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "User-Agent",
+          "value": "PostmanRuntime/7.39.1",
+          "system": true
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache",
+          "system": true
+        },
+        {
+          "key": "Postman-Token",
+          "value": "f7c38d0b-50dd-4b10-aadd-f6f91c473822",
+          "system": true
+        },
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8011",
+          "system": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "system": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "system": true
+        }
+      ],
+      "method": "GET",
+      "auth": {
+        "type": "noauth",
+        "noauth": []
+      }
+    },
+    "status_http": 200,
+    "status_text": "OK",
+    "response_headers": [
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011"
+      },
+      {
+        "key": "Connection",
+        "value": "close"
+      },
+      {
+        "key": "X-Powered-By",
+        "value": "PHP/8.3.33"
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache, private"
+      },
+      {
+        "key": "Date",
+        "value": "Sat, 28 Nov 2026 13:11:01 GMT"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Vary",
+        "value": "Origin"
+      }
+    ],
+    "response_time_ms": 292,
+    "response_json": {
+      "id": 1,
+      "user_id": 1,
+      "title": "Artikel Budi",
+      "content": "Isi artikel milik Budi.",
+      "created_at": "2026-11-28T13:11:00.000000Z",
+      "updated_at": "2026-11-28T13:11:00.000000Z",
+      "file_name": null,
+      "file_url": null
+    },
+    "response_text": "{\"id\":1,\"user_id\":1,\"title\":\"Artikel Budi\",\"content\":\"Isi artikel milik Budi.\",\"created_at\":\"2026-11-28T13:11:00.000000Z\",\"updated_at\":\"2026-11-28T13:11:00.000000Z\",\"file_name\":null,\"file_url\":null}",
+    "response_binary": null,
+    "response_bytes": 198,
+    "response_sha256": "08ef45489114399f8a0a6b54295e5f0321ba0fe4903609b224400a7727928262",
+    "assertions": [
+      {
+        "name": "HTTP 200",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "result": "LULUS",
+    "source_collection_item": {
+      "id": "E-10",
+      "name": "E-10 GET detail artikel 200",
+      "project": "praktikum_laravel_707012500122",
+      "method": "GET",
+      "url_template": "http://127.0.0.1:8011/api/posts/{{post_id}}",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:8011/api/posts/{{post_id}}",
+        "description": "Sesuai pengujian Modul 11.",
+        "auth": {
+          "type": "noauth"
+        }
+      },
+      "events": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", function () { pm.expect([200]).to.include(pm.response.code); });"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "E-11",
+    "name": "E-11 Register Andi 201",
+    "method": "POST",
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "auth",
+        "register"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "request": {
+      "description": {
+        "content": "Sesuai pengujian Modul 11.",
+        "type": "text/plain"
+      },
+      "url": {
+        "protocol": "http",
+        "port": "8011",
+        "path": [
+          "api",
+          "auth",
+          "register"
+        ],
+        "host": [
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        "query": [],
+        "variable": []
+      },
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "key": "User-Agent",
+          "value": "PostmanRuntime/7.39.1",
+          "system": true
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache",
+          "system": true
+        },
+        {
+          "key": "Postman-Token",
+          "value": "0c89c994-f1e6-4c04-874f-bbd2e015343d",
+          "system": true
+        },
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8011",
+          "system": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "system": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "system": true
+        },
+        {
+          "key": "Content-Length",
+          "value": "89",
+          "system": true
+        }
+      ],
+      "method": "POST",
+      "body": {
+        "mode": "raw",
+        "raw": "{\n  \"name\": \"Andi Saputra\",\n  \"email\": \"andi@example.com\",\n  \"password\": \"praktikum123\"\n}",
+        "options": {
+          "raw": {
+            "language": "json"
+          }
+        }
+      },
+      "auth": {
+        "type": "noauth",
+        "noauth": []
+      }
+    },
+    "status_http": 201,
+    "status_text": "Created",
+    "response_headers": [
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011"
+      },
+      {
+        "key": "Connection",
+        "value": "close"
+      },
+      {
+        "key": "X-Powered-By",
+        "value": "PHP/8.3.33"
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache, private"
+      },
+      {
+        "key": "Date",
+        "value": "Sat, 28 Nov 2026 13:11:02 GMT"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Vary",
+        "value": "Origin"
+      }
+    ],
+    "response_time_ms": 552,
+    "response_json": {
+      "message": "Registrasi berhasil",
+      "user": {
+        "id": 2,
+        "name": "Andi Saputra",
+        "email": "andi@example.com"
+      }
+    },
+    "response_text": "{\"message\":\"Registrasi berhasil\",\"user\":{\"id\":2,\"name\":\"Andi Saputra\",\"email\":\"andi@example.com\"}}",
+    "response_binary": null,
+    "response_bytes": 98,
+    "response_sha256": "6ffe3a80845ad2b35d5929f7c892db91d23218e486c2f65cb484e78b3ffa4fa1",
+    "assertions": [
+      {
+        "name": "HTTP 201",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "result": "LULUS",
+    "source_collection_item": {
+      "id": "E-11",
+      "name": "E-11 Register Andi 201",
+      "project": "praktikum_laravel_707012500122",
+      "method": "POST",
+      "url_template": "http://127.0.0.1:8011/api/auth/register",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:8011/api/auth/register",
+        "description": "Sesuai pengujian Modul 11.",
+        "auth": {
+          "type": "noauth"
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Andi Saputra\",\n  \"email\": \"andi@example.com\",\n  \"password\": \"praktikum123\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "events": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 201\", function () { pm.expect([201]).to.include(pm.response.code); });"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "E-12",
+    "name": "E-12 Login Andi + token",
+    "method": "POST",
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "auth",
+        "login"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "request": {
+      "description": {
+        "content": "Sesuai pengujian Modul 11.",
+        "type": "text/plain"
+      },
+      "url": {
+        "protocol": "http",
+        "port": "8011",
+        "path": [
+          "api",
+          "auth",
+          "login"
+        ],
+        "host": [
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        "query": [],
+        "variable": []
+      },
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "key": "User-Agent",
+          "value": "PostmanRuntime/7.39.1",
+          "system": true
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache",
+          "system": true
+        },
+        {
+          "key": "Postman-Token",
+          "value": "88ca029f-ae9e-4769-9f33-aa7e8e0ac2e2",
+          "system": true
+        },
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8011",
+          "system": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "system": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "system": true
+        },
+        {
+          "key": "Content-Length",
+          "value": "63",
+          "system": true
+        }
+      ],
+      "method": "POST",
+      "body": {
+        "mode": "raw",
+        "raw": "{\n  \"email\": \"andi@example.com\",\n  \"password\": \"praktikum123\"\n}",
+        "options": {
+          "raw": {
+            "language": "json"
+          }
+        }
+      },
+      "auth": {
+        "type": "noauth",
+        "noauth": []
+      }
+    },
+    "status_http": 200,
+    "status_text": "OK",
+    "response_headers": [
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011"
+      },
+      {
+        "key": "Connection",
+        "value": "close"
+      },
+      {
+        "key": "X-Powered-By",
+        "value": "PHP/8.3.33"
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache, private"
+      },
+      {
+        "key": "Date",
+        "value": "Sat, 28 Nov 2026 13:11:02 GMT"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Vary",
+        "value": "Origin"
+      }
+    ],
+    "response_time_ms": 619,
+    "response_json": {
+      "message": "Login berhasil",
+      "token_type": "Bearer",
+      "access_token": "2|Bmf6jkOB682sF7wXMKg03YiyMtkcOGUJ4Phl3R4B069cb91c",
+      "user": {
+        "id": 2,
+        "name": "Andi Saputra",
+        "email": "andi@example.com"
+      }
+    },
+    "response_text": "{\"message\":\"Login berhasil\",\"token_type\":\"Bearer\",\"access_token\":\"2|Bmf6jkOB682sF7wXMKg03YiyMtkcOGUJ4Phl3R4B069cb91c\",\"user\":{\"id\":2,\"name\":\"Andi Saputra\",\"email\":\"andi@example.com\"}}",
+    "response_binary": null,
+    "response_bytes": 183,
+    "response_sha256": "8b7c621ef4371fa7a6e16f7d65e37ae3f43ab02f539305a1d124b71c5d590a00",
+    "assertions": [
+      {
+        "name": "HTTP 200",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "result": "LULUS",
+    "source_collection_item": {
+      "id": "E-12",
+      "name": "E-12 Login Andi + token",
+      "project": "praktikum_laravel_707012500122",
+      "method": "POST",
+      "url_template": "http://127.0.0.1:8011/api/auth/login",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:8011/api/auth/login",
+        "description": "Sesuai pengujian Modul 11.",
+        "auth": {
+          "type": "noauth"
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"andi@example.com\",\n  \"password\": \"praktikum123\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "events": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", function () { pm.expect([200]).to.include(pm.response.code); });",
+              "try { const j=pm.response.json(); if(j.access_token) pm.collectionVariables.set(\"andi_token\",j.access_token); } catch (e) {}"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "E-13",
+    "name": "E-13 Andi PATCH artikel Budi 403",
+    "method": "PATCH",
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "posts",
+        "1"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "request": {
+      "description": {
+        "content": "Sesuai pengujian Modul 11.",
+        "type": "text/plain"
+      },
+      "url": {
+        "protocol": "http",
+        "port": "8011",
+        "path": [
+          "api",
+          "posts",
+          "1"
+        ],
+        "host": [
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        "query": [],
+        "variable": []
+      },
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "key": "Authorization",
+          "value": "Bearer 2|Bmf6jkOB682sF7wXMKg03YiyMtkcOGUJ4Phl3R4B069cb91c",
+          "system": true
+        },
+        {
+          "key": "User-Agent",
+          "value": "PostmanRuntime/7.39.1",
+          "system": true
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache",
+          "system": true
+        },
+        {
+          "key": "Postman-Token",
+          "value": "1786c56e-5f09-40da-9bea-7009ac26717c",
+          "system": true
+        },
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8011",
+          "system": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "system": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "system": true
+        },
+        {
+          "key": "Content-Length",
+          "value": "33",
+          "system": true
+        }
+      ],
+      "method": "PATCH",
+      "body": {
+        "mode": "raw",
+        "raw": "{\n  \"title\": \"Diubah oleh Andi\"\n}",
+        "options": {
+          "raw": {
+            "language": "json"
+          }
+        }
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": [
+          {
+            "type": "string",
+            "value": "2|Bmf6jkOB682sF7wXMKg03YiyMtkcOGUJ4Phl3R4B069cb91c",
+            "key": "token"
+          }
+        ]
+      }
+    },
+    "status_http": 403,
+    "status_text": "Forbidden",
+    "response_headers": [
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011"
+      },
+      {
+        "key": "Connection",
+        "value": "close"
+      },
+      {
+        "key": "X-Powered-By",
+        "value": "PHP/8.3.33"
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache, private"
+      },
+      {
+        "key": "Date",
+        "value": "Sat, 28 Nov 2026 13:11:03 GMT"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Vary",
+        "value": "Origin"
+      }
+    ],
+    "response_time_ms": 403,
+    "response_json": {
+      "message": "Anda tidak memiliki izin untuk mengubah post ini"
+    },
+    "response_text": "{\n    \"message\": \"Anda tidak memiliki izin untuk mengubah post ini\"\n}",
+    "response_binary": null,
+    "response_bytes": 69,
+    "response_sha256": "bcf047a3c1b8c9259cb93abd6672aa11de3c0da631553835c6755d91646848f0",
+    "assertions": [
+      {
+        "name": "HTTP 403",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "result": "LULUS",
+    "source_collection_item": {
+      "id": "E-13",
+      "name": "E-13 Andi PATCH artikel Budi 403",
+      "project": "praktikum_laravel_707012500122",
+      "method": "PATCH",
+      "url_template": "http://127.0.0.1:8011/api/posts/{{post_id}}",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:8011/api/posts/{{post_id}}",
+        "description": "Sesuai pengujian Modul 11.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{andi_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Diubah oleh Andi\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "events": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 403\", function () { pm.expect([403]).to.include(pm.response.code); });"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "E-14",
+    "name": "E-14 Andi DELETE artikel Budi 403",
+    "method": "DELETE",
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "posts",
+        "1"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "request": {
+      "description": {
+        "content": "Sesuai pengujian Modul 11.",
+        "type": "text/plain"
+      },
+      "url": {
+        "protocol": "http",
+        "port": "8011",
+        "path": [
+          "api",
+          "posts",
+          "1"
+        ],
+        "host": [
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        "query": [],
+        "variable": []
+      },
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "Authorization",
+          "value": "Bearer 2|Bmf6jkOB682sF7wXMKg03YiyMtkcOGUJ4Phl3R4B069cb91c",
+          "system": true
+        },
+        {
+          "key": "User-Agent",
+          "value": "PostmanRuntime/7.39.1",
+          "system": true
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache",
+          "system": true
+        },
+        {
+          "key": "Postman-Token",
+          "value": "fbd51e3f-6b41-419d-8988-f6c0edef2b55",
+          "system": true
+        },
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8011",
+          "system": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "system": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "system": true
+        }
+      ],
+      "method": "DELETE",
+      "auth": {
+        "type": "bearer",
+        "bearer": [
+          {
+            "type": "string",
+            "value": "2|Bmf6jkOB682sF7wXMKg03YiyMtkcOGUJ4Phl3R4B069cb91c",
+            "key": "token"
+          }
+        ]
+      }
+    },
+    "status_http": 403,
+    "status_text": "Forbidden",
+    "response_headers": [
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011"
+      },
+      {
+        "key": "Connection",
+        "value": "close"
+      },
+      {
+        "key": "X-Powered-By",
+        "value": "PHP/8.3.33"
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache, private"
+      },
+      {
+        "key": "Date",
+        "value": "Sat, 28 Nov 2026 13:11:03 GMT"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Vary",
+        "value": "Origin"
+      }
+    ],
+    "response_time_ms": 287,
+    "response_json": {
+      "message": "Anda tidak memiliki izin untuk mengubah post ini"
+    },
+    "response_text": "{\n    \"message\": \"Anda tidak memiliki izin untuk mengubah post ini\"\n}",
+    "response_binary": null,
+    "response_bytes": 69,
+    "response_sha256": "bcf047a3c1b8c9259cb93abd6672aa11de3c0da631553835c6755d91646848f0",
+    "assertions": [
+      {
+        "name": "HTTP 403",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "result": "LULUS",
+    "source_collection_item": {
+      "id": "E-14",
+      "name": "E-14 Andi DELETE artikel Budi 403",
+      "project": "praktikum_laravel_707012500122",
+      "method": "DELETE",
+      "url_template": "http://127.0.0.1:8011/api/posts/{{post_id}}",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:8011/api/posts/{{post_id}}",
+        "description": "Sesuai pengujian Modul 11.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{andi_token}}",
+              "type": "string"
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 403\", function () { pm.expect([403]).to.include(pm.response.code); });"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "E-15",
+    "name": "E-15 Budi PATCH artikel sendiri 200",
+    "method": "PATCH",
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "posts",
+        "1"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "request": {
+      "description": {
+        "content": "Sesuai pengujian Modul 11.",
+        "type": "text/plain"
+      },
+      "url": {
+        "protocol": "http",
+        "port": "8011",
+        "path": [
+          "api",
+          "posts",
+          "1"
+        ],
+        "host": [
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        "query": [],
+        "variable": []
+      },
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "key": "Authorization",
+          "value": "Bearer 1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+          "system": true
+        },
+        {
+          "key": "User-Agent",
+          "value": "PostmanRuntime/7.39.1",
+          "system": true
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache",
+          "system": true
+        },
+        {
+          "key": "Postman-Token",
+          "value": "ef5b1c68-6e2a-4dc5-9568-927c0e748ccd",
+          "system": true
+        },
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8011",
+          "system": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "system": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "system": true
+        },
+        {
+          "key": "Content-Length",
+          "value": "39",
+          "system": true
+        }
+      ],
+      "method": "PATCH",
+      "body": {
+        "mode": "raw",
+        "raw": "{\n  \"title\": \"Judul Diubah oleh Budi\"\n}",
+        "options": {
+          "raw": {
+            "language": "json"
+          }
+        }
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": [
+          {
+            "type": "string",
+            "value": "1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+            "key": "token"
+          }
+        ]
+      }
+    },
+    "status_http": 200,
+    "status_text": "OK",
+    "response_headers": [
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011"
+      },
+      {
+        "key": "Connection",
+        "value": "close"
+      },
+      {
+        "key": "X-Powered-By",
+        "value": "PHP/8.3.33"
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache, private"
+      },
+      {
+        "key": "Date",
+        "value": "Sat, 28 Nov 2026 13:11:04 GMT"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Vary",
+        "value": "Origin"
+      }
+    ],
+    "response_time_ms": 344,
+    "response_json": {
+      "id": 1,
+      "user_id": 1,
+      "title": "Judul Diubah oleh Budi",
+      "content": "Isi artikel milik Budi.",
+      "created_at": "2026-11-28T13:11:00.000000Z",
+      "updated_at": "2026-11-28T13:11:04.000000Z",
+      "file_name": null,
+      "file_url": null
+    },
+    "response_text": "{\"id\":1,\"user_id\":1,\"title\":\"Judul Diubah oleh Budi\",\"content\":\"Isi artikel milik Budi.\",\"created_at\":\"2026-11-28T13:11:00.000000Z\",\"updated_at\":\"2026-11-28T13:11:04.000000Z\",\"file_name\":null,\"file_url\":null}",
+    "response_binary": null,
+    "response_bytes": 208,
+    "response_sha256": "9d27bbb4c4e8d1e061bd5a4d83568f15d187e66a699fb264a44ff79a50a9d37e",
+    "assertions": [
+      {
+        "name": "HTTP 200",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "result": "LULUS",
+    "source_collection_item": {
+      "id": "E-15",
+      "name": "E-15 Budi PATCH artikel sendiri 200",
+      "project": "praktikum_laravel_707012500122",
+      "method": "PATCH",
+      "url_template": "http://127.0.0.1:8011/api/posts/{{post_id}}",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:8011/api/posts/{{post_id}}",
+        "description": "Sesuai pengujian Modul 11.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{budi_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Judul Diubah oleh Budi\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "events": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", function () { pm.expect([200]).to.include(pm.response.code); });"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "E-16",
+    "name": "E-16 GET /auth/me Budi 200",
+    "method": "GET",
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "auth",
+        "me"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "request": {
+      "description": {
+        "content": "Sesuai pengujian Modul 11.",
+        "type": "text/plain"
+      },
+      "url": {
+        "protocol": "http",
+        "port": "8011",
+        "path": [
+          "api",
+          "auth",
+          "me"
+        ],
+        "host": [
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        "query": [],
+        "variable": []
+      },
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "Authorization",
+          "value": "Bearer 1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+          "system": true
+        },
+        {
+          "key": "User-Agent",
+          "value": "PostmanRuntime/7.39.1",
+          "system": true
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache",
+          "system": true
+        },
+        {
+          "key": "Postman-Token",
+          "value": "a4e4f13a-561e-4fbf-83e6-cf06b9e522bf",
+          "system": true
+        },
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8011",
+          "system": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "system": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "system": true
+        }
+      ],
+      "method": "GET",
+      "auth": {
+        "type": "bearer",
+        "bearer": [
+          {
+            "type": "string",
+            "value": "1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+            "key": "token"
+          }
+        ]
+      }
+    },
+    "status_http": 200,
+    "status_text": "OK",
+    "response_headers": [
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011"
+      },
+      {
+        "key": "Connection",
+        "value": "close"
+      },
+      {
+        "key": "X-Powered-By",
+        "value": "PHP/8.3.33"
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache, private"
+      },
+      {
+        "key": "Date",
+        "value": "Sat, 28 Nov 2026 13:11:04 GMT"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Vary",
+        "value": "Origin"
+      }
+    ],
+    "response_time_ms": 297,
+    "response_json": {
+      "id": 1,
+      "name": "Budi Santoso",
+      "email": "budi@example.com"
+    },
+    "response_text": "{\"id\":1,\"name\":\"Budi Santoso\",\"email\":\"budi@example.com\"}",
+    "response_binary": null,
+    "response_bytes": 57,
+    "response_sha256": "a65397b4eba58cb2b549eca5cc629f2c203ce277181e995d0c91979ca0187c6e",
+    "assertions": [
+      {
+        "name": "HTTP 200",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "result": "LULUS",
+    "source_collection_item": {
+      "id": "E-16",
+      "name": "E-16 GET /auth/me Budi 200",
+      "project": "praktikum_laravel_707012500122",
+      "method": "GET",
+      "url_template": "http://127.0.0.1:8011/api/auth/me",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:8011/api/auth/me",
+        "description": "Sesuai pengujian Modul 11.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{budi_token}}",
+              "type": "string"
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", function () { pm.expect([200]).to.include(pm.response.code); });"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "E-17",
+    "name": "E-17 POST gambar JPG 201",
+    "method": "POST",
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "posts"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "request": {
+      "description": {
+        "content": "Pada Body -> form-data, baris file harus Type: File dan pilih file tests/fixtures/cover_kecil.png",
+        "type": "text/plain"
+      },
+      "url": {
+        "protocol": "http",
+        "port": "8011",
+        "path": [
+          "api",
+          "posts"
+        ],
+        "host": [
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        "query": [],
+        "variable": []
+      },
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "Authorization",
+          "value": "Bearer 1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+          "system": true
+        },
+        {
+          "key": "User-Agent",
+          "value": "PostmanRuntime/7.39.1",
+          "system": true
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache",
+          "system": true
+        },
+        {
+          "key": "Postman-Token",
+          "value": "388396f7-f829-4942-ad35-398732a86cff",
+          "system": true
+        },
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8011",
+          "system": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "system": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "system": true
+        },
+        {
+          "key": "Content-Length",
+          "value": "2562",
+          "system": true
+        }
+      ],
+      "method": "POST",
+      "body": {
+        "mode": "formdata",
+        "formdata": [
+          {
+            "key": "title",
+            "value": "ini ada gambar",
+            "type": "text"
+          },
+          {
+            "key": "content",
+            "value": "gambar dari gambarr",
+            "type": "text"
+          },
+          {
+            "key": "file",
+            "type": "file",
+            "src": "C:/SEM 3 SIKC/PABW/praktikum_laravel_707012500122/storage/app/modul11-suite/source/praktikum_laravel_707012500122/postman/fixtures/cover_kecil.png"
+          }
+        ]
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": [
+          {
+            "type": "string",
+            "value": "1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+            "key": "token"
+          }
+        ]
+      }
+    },
+    "status_http": 201,
+    "status_text": "Created",
+    "response_headers": [
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011"
+      },
+      {
+        "key": "Connection",
+        "value": "close"
+      },
+      {
+        "key": "X-Powered-By",
+        "value": "PHP/8.3.33"
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache, private"
+      },
+      {
+        "key": "Date",
+        "value": "Sat, 28 Nov 2026 13:11:05 GMT"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Vary",
+        "value": "Origin"
+      }
+    ],
+    "response_time_ms": 957,
+    "response_json": {
+      "title": "ini ada gambar",
+      "content": "gambar dari gambarr",
+      "file_name": "cover_kecil.png",
+      "user_id": 1,
+      "updated_at": "2026-11-28T13:11:05.000000Z",
+      "created_at": "2026-11-28T13:11:05.000000Z",
+      "id": 2,
+      "file_url": "http://127.0.0.1:8011/api/posts/2/file"
+    },
+    "response_text": "{\"title\":\"ini ada gambar\",\"content\":\"gambar dari gambarr\",\"file_name\":\"cover_kecil.png\",\"user_id\":1,\"updated_at\":\"2026-11-28T13:11:05.000000Z\",\"created_at\":\"2026-11-28T13:11:05.000000Z\",\"id\":2,\"file_url\":\"http:\\/\\/127.0.0.1:8011\\/api\\/posts\\/2\\/file\"}",
+    "response_binary": null,
+    "response_bytes": 251,
+    "response_sha256": "307cedfd8e96a4ece09d700eed8efa7aba808c80568fb6cfc5e650e200b68af7",
+    "assertions": [
+      {
+        "name": "HTTP 201",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "result": "LULUS",
+    "source_collection_item": {
+      "id": "E-17",
+      "name": "E-17 POST gambar JPG 201",
+      "project": "praktikum_laravel_707012500122",
+      "method": "POST",
+      "url_template": "http://127.0.0.1:8011/api/posts",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:8011/api/posts",
+        "description": "Pada Body -> form-data, baris file harus Type: File dan pilih file tests/fixtures/cover_kecil.png",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{budi_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "title",
+              "value": "ini ada gambar",
+              "type": "text"
+            },
+            {
+              "key": "content",
+              "value": "gambar dari gambarr",
+              "type": "text"
+            },
+            {
+              "key": "file",
+              "type": "file",
+              "src": "C:/SEM 3 SIKC/PABW/praktikum_laravel_707012500122/storage/app/modul11-suite/source/praktikum_laravel_707012500122/postman/fixtures/cover_kecil.png"
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 201\", function () { pm.expect([201]).to.include(pm.response.code); });",
+              "try { const j=pm.response.json(); if(j.id) pm.collectionVariables.set(\"file_post_id\",j.id); } catch (e) {}"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "E-18",
+    "name": "E-18 GET file publik 200",
+    "method": "GET",
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "posts",
+        "2",
+        "file"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "request": {
+      "description": {
+        "content": "Sesuai pengujian Modul 11.",
+        "type": "text/plain"
+      },
+      "url": {
+        "protocol": "http",
+        "port": "8011",
+        "path": [
+          "api",
+          "posts",
+          "2",
+          "file"
+        ],
+        "host": [
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        "query": [],
+        "variable": []
+      },
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "User-Agent",
+          "value": "PostmanRuntime/7.39.1",
+          "system": true
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache",
+          "system": true
+        },
+        {
+          "key": "Postman-Token",
+          "value": "4969b461-e7de-4a52-9871-95ba3f521f61",
+          "system": true
+        },
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8011",
+          "system": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "system": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "system": true
+        }
+      ],
+      "method": "GET",
+      "auth": {
+        "type": "noauth",
+        "noauth": []
+      }
+    },
+    "status_http": 200,
+    "status_text": "OK",
+    "response_headers": [
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011"
+      },
+      {
+        "key": "Connection",
+        "value": "close"
+      },
+      {
+        "key": "X-Powered-By",
+        "value": "PHP/8.3.33"
+      },
+      {
+        "key": "Content-Type",
+        "value": "image/png"
+      },
+      {
+        "key": "Content-Length",
+        "value": "2107"
+      },
+      {
+        "key": "Content-Disposition",
+        "value": "inline; filename=cover_kecil.png"
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache, private"
+      },
+      {
+        "key": "Date",
+        "value": "Sat, 28 Nov 2026 13:11:06 GMT"
+      },
+      {
+        "key": "Vary",
+        "value": "Origin"
+      }
+    ],
+    "response_time_ms": 586,
+    "response_json": null,
+    "response_text": null,
+    "response_binary": "E-18-response.bin",
+    "response_bytes": 2107,
+    "response_sha256": "87e323589e5b79bb51ce5f81989502ea5630c7acd62f0785d12916518740c2df",
+    "assertions": [
+      {
+        "name": "HTTP 200",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "result": "LULUS",
+    "source_collection_item": {
+      "id": "E-18",
+      "name": "E-18 GET file publik 200",
+      "project": "praktikum_laravel_707012500122",
+      "method": "GET",
+      "url_template": "http://127.0.0.1:8011/api/posts/{{file_post_id}}/file",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:8011/api/posts/{{file_post_id}}/file",
+        "description": "Sesuai pengujian Modul 11.",
+        "auth": {
+          "type": "noauth"
+        }
+      },
+      "events": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", function () { pm.expect([200]).to.include(pm.response.code); });"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "E-19",
+    "name": "E-19 GET file pada post tanpa lampiran 404",
+    "method": "GET",
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "posts",
+        "1",
+        "file"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "request": {
+      "description": {
+        "content": "Sesuai pengujian Modul 11.",
+        "type": "text/plain"
+      },
+      "url": {
+        "protocol": "http",
+        "port": "8011",
+        "path": [
+          "api",
+          "posts",
+          "1",
+          "file"
+        ],
+        "host": [
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        "query": [],
+        "variable": []
+      },
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "User-Agent",
+          "value": "PostmanRuntime/7.39.1",
+          "system": true
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache",
+          "system": true
+        },
+        {
+          "key": "Postman-Token",
+          "value": "1e721000-76e9-4967-a55b-f4968962f79e",
+          "system": true
+        },
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8011",
+          "system": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "system": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "system": true
+        }
+      ],
+      "method": "GET",
+      "auth": {
+        "type": "noauth",
+        "noauth": []
+      }
+    },
+    "status_http": 404,
+    "status_text": "Not Found",
+    "response_headers": [
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011"
+      },
+      {
+        "key": "Connection",
+        "value": "close"
+      },
+      {
+        "key": "X-Powered-By",
+        "value": "PHP/8.3.33"
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache, private"
+      },
+      {
+        "key": "Date",
+        "value": "Sat, 28 Nov 2026 13:11:07 GMT"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Vary",
+        "value": "Origin"
+      }
+    ],
+    "response_time_ms": 314,
+    "response_json": {
+      "message": "File tidak ditemukan"
+    },
+    "response_text": "{\n    \"message\": \"File tidak ditemukan\"\n}",
+    "response_binary": null,
+    "response_bytes": 41,
+    "response_sha256": "1151603f3b759d44f0a0be9234b5ab3a8da6eedbd6fa391b18541622b748368f",
+    "assertions": [
+      {
+        "name": "HTTP 404",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "result": "LULUS",
+    "source_collection_item": {
+      "id": "E-19",
+      "name": "E-19 GET file pada post tanpa lampiran 404",
+      "project": "praktikum_laravel_707012500122",
+      "method": "GET",
+      "url_template": "http://127.0.0.1:8011/api/posts/{{post_id}}/file",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:8011/api/posts/{{post_id}}/file",
+        "description": "Sesuai pengujian Modul 11.",
+        "auth": {
+          "type": "noauth"
+        }
+      },
+      "events": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 404\", function () { pm.expect([404]).to.include(pm.response.code); });"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "E-20",
+    "name": "E-20 Upload tipe .ino ditolak 422",
+    "method": "POST",
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "posts"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "request": {
+      "description": {
+        "content": "Pilih tests/fixtures/Arduino.ino pada field file.",
+        "type": "text/plain"
+      },
+      "url": {
+        "protocol": "http",
+        "port": "8011",
+        "path": [
+          "api",
+          "posts"
+        ],
+        "host": [
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        "query": [],
+        "variable": []
+      },
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "Authorization",
+          "value": "Bearer 1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+          "system": true
+        },
+        {
+          "key": "User-Agent",
+          "value": "PostmanRuntime/7.39.1",
+          "system": true
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache",
+          "system": true
+        },
+        {
+          "key": "Postman-Token",
+          "value": "2927fe4c-df84-4cd7-a423-c177739d73b4",
+          "system": true
+        },
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8011",
+          "system": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "system": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "system": true
+        },
+        {
+          "key": "Content-Length",
+          "value": "484",
+          "system": true
+        }
+      ],
+      "method": "POST",
+      "body": {
+        "mode": "formdata",
+        "formdata": [
+          {
+            "key": "title",
+            "value": "Arduino",
+            "type": "text"
+          },
+          {
+            "key": "content",
+            "value": "nyoba arduino",
+            "type": "text"
+          },
+          {
+            "key": "file",
+            "type": "file",
+            "src": "C:/SEM 3 SIKC/PABW/praktikum_laravel_707012500122/storage/app/modul11-suite/source/praktikum_laravel_707012500122/postman/fixtures/Arduino.ino"
+          }
+        ]
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": [
+          {
+            "type": "string",
+            "value": "1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+            "key": "token"
+          }
+        ]
+      }
+    },
+    "status_http": 201,
+    "status_text": "Created",
+    "response_headers": [
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011"
+      },
+      {
+        "key": "Connection",
+        "value": "close"
+      },
+      {
+        "key": "X-Powered-By",
+        "value": "PHP/8.3.33"
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache, private"
+      },
+      {
+        "key": "Date",
+        "value": "Sat, 28 Nov 2026 13:11:07 GMT"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Vary",
+        "value": "Origin"
+      }
+    ],
+    "response_time_ms": 450,
+    "response_json": {
+      "title": "Arduino",
+      "content": "nyoba arduino",
+      "file_name": "Arduino.ino",
+      "user_id": 1,
+      "updated_at": "2026-11-28T13:11:07.000000Z",
+      "created_at": "2026-11-28T13:11:07.000000Z",
+      "id": 3,
+      "file_url": "http://127.0.0.1:8011/api/posts/3/file"
+    },
+    "response_text": "{\"title\":\"Arduino\",\"content\":\"nyoba arduino\",\"file_name\":\"Arduino.ino\",\"user_id\":1,\"updated_at\":\"2026-11-28T13:11:07.000000Z\",\"created_at\":\"2026-11-28T13:11:07.000000Z\",\"id\":3,\"file_url\":\"http:\\/\\/127.0.0.1:8011\\/api\\/posts\\/3\\/file\"}",
+    "response_binary": null,
+    "response_bytes": 234,
+    "response_sha256": "540c6fd11f3cad7ae4ad08f415180663c45e254364fc9fdd8065a48663cfbe07",
+    "assertions": [
+      {
+        "name": "HTTP 422",
+        "passed": false,
+        "error": {
+          "name": "AssertionError",
+          "index": 0,
+          "test": "HTTP 422",
+          "message": "expected [ 422 ] to include 201",
+          "stack": "AssertionError: expected [ 422 ] to include 201\n   at Object.eval sandbox-script.js:1:20)"
+        }
+      }
+    ],
+    "result": "GAGAL",
+    "source_collection_item": {
+      "id": "E-20",
+      "name": "E-20 Upload tipe .ino ditolak 422",
+      "project": "praktikum_laravel_707012500122",
+      "method": "POST",
+      "url_template": "http://127.0.0.1:8011/api/posts",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:8011/api/posts",
+        "description": "Pilih tests/fixtures/Arduino.ino pada field file.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{budi_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "title",
+              "value": "Arduino",
+              "type": "text"
+            },
+            {
+              "key": "content",
+              "value": "nyoba arduino",
+              "type": "text"
+            },
+            {
+              "key": "file",
+              "type": "file",
+              "src": "C:/SEM 3 SIKC/PABW/praktikum_laravel_707012500122/storage/app/modul11-suite/source/praktikum_laravel_707012500122/postman/fixtures/Arduino.ino"
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 422\", function () { pm.expect([422]).to.include(pm.response.code); });"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "E-21",
+    "name": "E-21 Upload file lebih 5 MB ditolak 422",
+    "method": "POST",
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "posts"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "request": {
+      "description": {
+        "content": "Gunakan fixture besar > 5 MB atau buat sendiri.",
+        "type": "text/plain"
+      },
+      "url": {
+        "protocol": "http",
+        "port": "8011",
+        "path": [
+          "api",
+          "posts"
+        ],
+        "host": [
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        "query": [],
+        "variable": []
+      },
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "Authorization",
+          "value": "Bearer 1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+          "system": true
+        },
+        {
+          "key": "User-Agent",
+          "value": "PostmanRuntime/7.39.1",
+          "system": true
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache",
+          "system": true
+        },
+        {
+          "key": "Postman-Token",
+          "value": "47503fe1-00c2-445c-a430-629108786645",
+          "system": true
+        },
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8011",
+          "system": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "system": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "system": true
+        },
+        {
+          "key": "Content-Length",
+          "value": "7677121",
+          "system": true
+        }
+      ],
+      "method": "POST",
+      "body": {
+        "mode": "formdata",
+        "formdata": [
+          {
+            "key": "title",
+            "value": "Ukuran Besar",
+            "type": "text"
+          },
+          {
+            "key": "content",
+            "value": "contoh file besar",
+            "type": "text"
+          },
+          {
+            "key": "file",
+            "type": "file",
+            "src": "C:/SEM 3 SIKC/PABW/praktikum_laravel_707012500122/storage/app/modul11-suite/source/praktikum_laravel_707012500122/postman/fixtures/file_lebih_5MB.png"
+          }
+        ]
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": [
+          {
+            "type": "string",
+            "value": "1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+            "key": "token"
+          }
+        ]
+      }
+    },
+    "status_http": 422,
+    "status_text": "Unprocessable Content",
+    "response_headers": [
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011"
+      },
+      {
+        "key": "Connection",
+        "value": "close"
+      },
+      {
+        "key": "X-Powered-By",
+        "value": "PHP/8.3.33"
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache, private"
+      },
+      {
+        "key": "Date",
+        "value": "Sat, 28 Nov 2026 13:11:09 GMT"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Vary",
+        "value": "Origin"
+      }
+    ],
+    "response_time_ms": 1052,
+    "response_json": {
+      "message": "Ukuran file maksimal 5 MB.",
+      "errors": {
+        "file": [
+          "Ukuran file maksimal 5 MB."
+        ]
+      }
+    },
+    "response_text": "{\"message\":\"Ukuran file maksimal 5 MB.\",\"errors\":{\"file\":[\"Ukuran file maksimal 5 MB.\"]}}",
+    "response_binary": null,
+    "response_bytes": 89,
+    "response_sha256": "d9f779d3f5b3044f74d015b3001b3637843f5ca9cac50cc86eb3352d0a383742",
+    "assertions": [
+      {
+        "name": "HTTP 422",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "result": "LULUS",
+    "source_collection_item": {
+      "id": "E-21",
+      "name": "E-21 Upload file lebih 5 MB ditolak 422",
+      "project": "praktikum_laravel_707012500122",
+      "method": "POST",
+      "url_template": "http://127.0.0.1:8011/api/posts",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:8011/api/posts",
+        "description": "Gunakan fixture besar > 5 MB atau buat sendiri.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{budi_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "title",
+              "value": "Ukuran Besar",
+              "type": "text"
+            },
+            {
+              "key": "content",
+              "value": "contoh file besar",
+              "type": "text"
+            },
+            {
+              "key": "file",
+              "type": "file",
+              "src": "C:/SEM 3 SIKC/PABW/praktikum_laravel_707012500122/storage/app/modul11-suite/source/praktikum_laravel_707012500122/postman/fixtures/file_lebih_5MB.png"
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 422\", function () { pm.expect([422]).to.include(pm.response.code); });"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "E-22",
+    "name": "E-22 Ganti file POST _method PATCH 200",
+    "method": "POST",
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "posts",
+        "2"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "request": {
+      "description": {
+        "content": "Sesuai pengujian Modul 11.",
+        "type": "text/plain"
+      },
+      "url": {
+        "protocol": "http",
+        "port": "8011",
+        "path": [
+          "api",
+          "posts",
+          "2"
+        ],
+        "host": [
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        "query": [],
+        "variable": []
+      },
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "Authorization",
+          "value": "Bearer 1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+          "system": true
+        },
+        {
+          "key": "User-Agent",
+          "value": "PostmanRuntime/7.39.1",
+          "system": true
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache",
+          "system": true
+        },
+        {
+          "key": "Postman-Token",
+          "value": "2c9312a5-48ab-4b5d-9722-8e9373021c95",
+          "system": true
+        },
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8011",
+          "system": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "system": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "system": true
+        },
+        {
+          "key": "Content-Length",
+          "value": "2673",
+          "system": true
+        }
+      ],
+      "method": "POST",
+      "body": {
+        "mode": "formdata",
+        "formdata": [
+          {
+            "key": "_method",
+            "value": "PATCH",
+            "type": "text"
+          },
+          {
+            "key": "title",
+            "value": "gambar ganti",
+            "type": "text"
+          },
+          {
+            "key": "content",
+            "value": "gambar harus ganti ya",
+            "type": "text"
+          },
+          {
+            "key": "file",
+            "type": "file",
+            "src": "C:/SEM 3 SIKC/PABW/praktikum_laravel_707012500122/storage/app/modul11-suite/source/praktikum_laravel_707012500122/postman/fixtures/cover_kecil.png"
+          }
+        ]
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": [
+          {
+            "type": "string",
+            "value": "1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+            "key": "token"
+          }
+        ]
+      }
+    },
+    "status_http": 200,
+    "status_text": "OK",
+    "response_headers": [
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011"
+      },
+      {
+        "key": "Connection",
+        "value": "close"
+      },
+      {
+        "key": "X-Powered-By",
+        "value": "PHP/8.3.33"
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache, private"
+      },
+      {
+        "key": "Date",
+        "value": "Sat, 28 Nov 2026 13:11:09 GMT"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Vary",
+        "value": "Origin"
+      }
+    ],
+    "response_time_ms": 401,
+    "response_json": {
+      "id": 2,
+      "user_id": 1,
+      "title": "gambar ganti",
+      "content": "gambar harus ganti ya",
+      "created_at": "2026-11-28T13:11:05.000000Z",
+      "updated_at": "2026-11-28T13:11:09.000000Z",
+      "file_name": "cover_kecil.png",
+      "file_url": "http://127.0.0.1:8011/api/posts/2/file"
+    },
+    "response_text": "{\"id\":2,\"user_id\":1,\"title\":\"gambar ganti\",\"content\":\"gambar harus ganti ya\",\"created_at\":\"2026-11-28T13:11:05.000000Z\",\"updated_at\":\"2026-11-28T13:11:09.000000Z\",\"file_name\":\"cover_kecil.png\",\"file_url\":\"http:\\/\\/127.0.0.1:8011\\/api\\/posts\\/2\\/file\"}",
+    "response_binary": null,
+    "response_bytes": 251,
+    "response_sha256": "4e906805abe8aa27c12395391a09815800d25158cb19e9541a146ffaa2ad54fc",
+    "assertions": [
+      {
+        "name": "HTTP 200",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "result": "LULUS",
+    "source_collection_item": {
+      "id": "E-22",
+      "name": "E-22 Ganti file POST _method PATCH 200",
+      "project": "praktikum_laravel_707012500122",
+      "method": "POST",
+      "url_template": "http://127.0.0.1:8011/api/posts/{{file_post_id}}",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:8011/api/posts/{{file_post_id}}",
+        "description": "Sesuai pengujian Modul 11.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{budi_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "_method",
+              "value": "PATCH",
+              "type": "text"
+            },
+            {
+              "key": "title",
+              "value": "gambar ganti",
+              "type": "text"
+            },
+            {
+              "key": "content",
+              "value": "gambar harus ganti ya",
+              "type": "text"
+            },
+            {
+              "key": "file",
+              "type": "file",
+              "src": "C:/SEM 3 SIKC/PABW/praktikum_laravel_707012500122/storage/app/modul11-suite/source/praktikum_laravel_707012500122/postman/fixtures/cover_kecil.png"
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", function () { pm.expect([200]).to.include(pm.response.code); });"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "E-23",
+    "name": "E-23 Hapus lampiran PATCH 200",
+    "method": "PATCH",
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "posts",
+        "2"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "request": {
+      "description": {
+        "content": "Sesuai pengujian Modul 11.",
+        "type": "text/plain"
+      },
+      "url": {
+        "protocol": "http",
+        "port": "8011",
+        "path": [
+          "api",
+          "posts",
+          "2"
+        ],
+        "host": [
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        "query": [],
+        "variable": []
+      },
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "key": "Authorization",
+          "value": "Bearer 1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+          "system": true
+        },
+        {
+          "key": "User-Agent",
+          "value": "PostmanRuntime/7.39.1",
+          "system": true
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache",
+          "system": true
+        },
+        {
+          "key": "Postman-Token",
+          "value": "f982391a-99fd-44e4-abab-81343745d159",
+          "system": true
+        },
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8011",
+          "system": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "system": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "system": true
+        },
+        {
+          "key": "Content-Length",
+          "value": "25",
+          "system": true
+        }
+      ],
+      "method": "PATCH",
+      "body": {
+        "mode": "raw",
+        "raw": "{\n  \"remove_file\": true\n}",
+        "options": {
+          "raw": {
+            "language": "json"
+          }
+        }
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": [
+          {
+            "type": "string",
+            "value": "1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+            "key": "token"
+          }
+        ]
+      }
+    },
+    "status_http": 200,
+    "status_text": "OK",
+    "response_headers": [
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011"
+      },
+      {
+        "key": "Connection",
+        "value": "close"
+      },
+      {
+        "key": "X-Powered-By",
+        "value": "PHP/8.3.33"
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache, private"
+      },
+      {
+        "key": "Date",
+        "value": "Sat, 28 Nov 2026 13:11:10 GMT"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Vary",
+        "value": "Origin"
+      }
+    ],
+    "response_time_ms": 455,
+    "response_json": {
+      "id": 2,
+      "user_id": 1,
+      "title": "gambar ganti",
+      "content": "gambar harus ganti ya",
+      "created_at": "2026-11-28T13:11:05.000000Z",
+      "updated_at": "2026-11-28T13:11:10.000000Z",
+      "file_name": null,
+      "file_url": null
+    },
+    "response_text": "{\"id\":2,\"user_id\":1,\"title\":\"gambar ganti\",\"content\":\"gambar harus ganti ya\",\"created_at\":\"2026-11-28T13:11:05.000000Z\",\"updated_at\":\"2026-11-28T13:11:10.000000Z\",\"file_name\":null,\"file_url\":null}",
+    "response_binary": null,
+    "response_bytes": 196,
+    "response_sha256": "29aff92e841ece14205f31c1cdd55b8ec2f5cd9728c56e2d95289da6b2bf5d82",
+    "assertions": [
+      {
+        "name": "HTTP 200",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "result": "LULUS",
+    "source_collection_item": {
+      "id": "E-23",
+      "name": "E-23 Hapus lampiran PATCH 200",
+      "project": "praktikum_laravel_707012500122",
+      "method": "PATCH",
+      "url_template": "http://127.0.0.1:8011/api/posts/{{file_post_id}}",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:8011/api/posts/{{file_post_id}}",
+        "description": "Sesuai pengujian Modul 11.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{budi_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"remove_file\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "events": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", function () { pm.expect([200]).to.include(pm.response.code); });"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "E-24",
+    "name": "E-24 GET file setelah remove 404",
+    "method": "GET",
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "posts",
+        "2",
+        "file"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "request": {
+      "description": {
+        "content": "Sesuai pengujian Modul 11.",
+        "type": "text/plain"
+      },
+      "url": {
+        "protocol": "http",
+        "port": "8011",
+        "path": [
+          "api",
+          "posts",
+          "2",
+          "file"
+        ],
+        "host": [
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        "query": [],
+        "variable": []
+      },
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "User-Agent",
+          "value": "PostmanRuntime/7.39.1",
+          "system": true
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache",
+          "system": true
+        },
+        {
+          "key": "Postman-Token",
+          "value": "f007ef90-2e97-4014-82b6-51a3a21b79c0",
+          "system": true
+        },
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8011",
+          "system": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "system": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "system": true
+        }
+      ],
+      "method": "GET",
+      "auth": {
+        "type": "noauth",
+        "noauth": []
+      }
+    },
+    "status_http": 404,
+    "status_text": "Not Found",
+    "response_headers": [
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011"
+      },
+      {
+        "key": "Connection",
+        "value": "close"
+      },
+      {
+        "key": "X-Powered-By",
+        "value": "PHP/8.3.33"
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache, private"
+      },
+      {
+        "key": "Date",
+        "value": "Sat, 28 Nov 2026 13:11:10 GMT"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Vary",
+        "value": "Origin"
+      }
+    ],
+    "response_time_ms": 403,
+    "response_json": {
+      "message": "File tidak ditemukan"
+    },
+    "response_text": "{\n    \"message\": \"File tidak ditemukan\"\n}",
+    "response_binary": null,
+    "response_bytes": 41,
+    "response_sha256": "1151603f3b759d44f0a0be9234b5ab3a8da6eedbd6fa391b18541622b748368f",
+    "assertions": [
+      {
+        "name": "HTTP 404",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "result": "LULUS",
+    "source_collection_item": {
+      "id": "E-24",
+      "name": "E-24 GET file setelah remove 404",
+      "project": "praktikum_laravel_707012500122",
+      "method": "GET",
+      "url_template": "http://127.0.0.1:8011/api/posts/{{file_post_id}}/file",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:8011/api/posts/{{file_post_id}}/file",
+        "description": "Sesuai pengujian Modul 11.",
+        "auth": {
+          "type": "noauth"
+        }
+      },
+      "events": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 404\", function () { pm.expect([404]).to.include(pm.response.code); });"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "E-25",
+    "name": "E-25 Hapus artikel Budi 200",
+    "method": "DELETE",
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "posts",
+        "2"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "request": {
+      "description": {
+        "content": "Sesuai pengujian Modul 11.",
+        "type": "text/plain"
+      },
+      "url": {
+        "protocol": "http",
+        "port": "8011",
+        "path": [
+          "api",
+          "posts",
+          "2"
+        ],
+        "host": [
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        "query": [],
+        "variable": []
+      },
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "Authorization",
+          "value": "Bearer 1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+          "system": true
+        },
+        {
+          "key": "User-Agent",
+          "value": "PostmanRuntime/7.39.1",
+          "system": true
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache",
+          "system": true
+        },
+        {
+          "key": "Postman-Token",
+          "value": "fe590c13-314c-4138-9495-118f16366722",
+          "system": true
+        },
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8011",
+          "system": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "system": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "system": true
+        }
+      ],
+      "method": "DELETE",
+      "auth": {
+        "type": "bearer",
+        "bearer": [
+          {
+            "type": "string",
+            "value": "1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+            "key": "token"
+          }
+        ]
+      }
+    },
+    "status_http": 200,
+    "status_text": "OK",
+    "response_headers": [
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011"
+      },
+      {
+        "key": "Connection",
+        "value": "close"
+      },
+      {
+        "key": "X-Powered-By",
+        "value": "PHP/8.3.33"
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache, private"
+      },
+      {
+        "key": "Date",
+        "value": "Sat, 28 Nov 2026 13:11:11 GMT"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Vary",
+        "value": "Origin"
+      }
+    ],
+    "response_time_ms": 332,
+    "response_json": {
+      "message": "Post berhasil dihapus"
+    },
+    "response_text": "{\"message\":\"Post berhasil dihapus\"}",
+    "response_binary": null,
+    "response_bytes": 35,
+    "response_sha256": "b8c67b363ea15e99209f03f9f3251265d85006f8419d37055e05e7be3282cccc",
+    "assertions": [
+      {
+        "name": "HTTP 200",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "result": "LULUS",
+    "source_collection_item": {
+      "id": "E-25",
+      "name": "E-25 Hapus artikel Budi 200",
+      "project": "praktikum_laravel_707012500122",
+      "method": "DELETE",
+      "url_template": "http://127.0.0.1:8011/api/posts/{{file_post_id}}",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:8011/api/posts/{{file_post_id}}",
+        "description": "Sesuai pengujian Modul 11.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{budi_token}}",
+              "type": "string"
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", function () { pm.expect([200]).to.include(pm.response.code); });"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "E-26",
+    "name": "E-26 Logout Budi 200",
+    "method": "POST",
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "auth",
+        "logout"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "request": {
+      "description": {
+        "content": "Sesuai pengujian Modul 11.",
+        "type": "text/plain"
+      },
+      "url": {
+        "protocol": "http",
+        "port": "8011",
+        "path": [
+          "api",
+          "auth",
+          "logout"
+        ],
+        "host": [
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        "query": [],
+        "variable": []
+      },
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "Authorization",
+          "value": "Bearer 1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+          "system": true
+        },
+        {
+          "key": "User-Agent",
+          "value": "PostmanRuntime/7.39.1",
+          "system": true
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache",
+          "system": true
+        },
+        {
+          "key": "Postman-Token",
+          "value": "0f4c61c9-6b6e-4234-8458-7cf6500c9738",
+          "system": true
+        },
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8011",
+          "system": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "system": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "system": true
+        },
+        {
+          "key": "Content-Length",
+          "value": "0",
+          "system": true
+        }
+      ],
+      "method": "POST",
+      "auth": {
+        "type": "bearer",
+        "bearer": [
+          {
+            "type": "string",
+            "value": "1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+            "key": "token"
+          }
+        ]
+      }
+    },
+    "status_http": 200,
+    "status_text": "OK",
+    "response_headers": [
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011"
+      },
+      {
+        "key": "Connection",
+        "value": "close"
+      },
+      {
+        "key": "X-Powered-By",
+        "value": "PHP/8.3.33"
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache, private"
+      },
+      {
+        "key": "Date",
+        "value": "Sat, 28 Nov 2026 13:11:11 GMT"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Vary",
+        "value": "Origin"
+      }
+    ],
+    "response_time_ms": 349,
+    "response_json": {
+      "message": "Logout berhasil"
+    },
+    "response_text": "{\"message\":\"Logout berhasil\"}",
+    "response_binary": null,
+    "response_bytes": 29,
+    "response_sha256": "dc40c5b6e21f5aa64e69afb306980007fd3251af6a6085905a054c8bc52252ac",
+    "assertions": [
+      {
+        "name": "HTTP 200",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "result": "LULUS",
+    "source_collection_item": {
+      "id": "E-26",
+      "name": "E-26 Logout Budi 200",
+      "project": "praktikum_laravel_707012500122",
+      "method": "POST",
+      "url_template": "http://127.0.0.1:8011/api/auth/logout",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:8011/api/auth/logout",
+        "description": "Sesuai pengujian Modul 11.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{budi_token}}",
+              "type": "string"
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", function () { pm.expect([200]).to.include(pm.response.code); });"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "E-27",
+    "name": "E-27 /auth/me token dicabut 401",
+    "method": "GET",
+    "url": {
+      "protocol": "http",
+      "port": "8011",
+      "path": [
+        "api",
+        "auth",
+        "me"
+      ],
+      "host": [
+        "127",
+        "0",
+        "0",
+        "1"
+      ],
+      "query": [],
+      "variable": []
+    },
+    "request": {
+      "description": {
+        "content": "Sesuai pengujian Modul 11.",
+        "type": "text/plain"
+      },
+      "url": {
+        "protocol": "http",
+        "port": "8011",
+        "path": [
+          "api",
+          "auth",
+          "me"
+        ],
+        "host": [
+          "127",
+          "0",
+          "0",
+          "1"
+        ],
+        "query": [],
+        "variable": []
+      },
+      "header": [
+        {
+          "key": "Accept",
+          "value": "application/json"
+        },
+        {
+          "key": "Authorization",
+          "value": "Bearer 1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+          "system": true
+        },
+        {
+          "key": "User-Agent",
+          "value": "PostmanRuntime/7.39.1",
+          "system": true
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache",
+          "system": true
+        },
+        {
+          "key": "Postman-Token",
+          "value": "1e7e378c-cf76-46af-8486-aaade92720be",
+          "system": true
+        },
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8011",
+          "system": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "system": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "system": true
+        }
+      ],
+      "method": "GET",
+      "auth": {
+        "type": "bearer",
+        "bearer": [
+          {
+            "type": "string",
+            "value": "1|Xz9zndYCDqrY4rgIqBBxmgaAyQ7fmv15lUuF8R2R76cd0190",
+            "key": "token"
+          }
+        ]
+      }
+    },
+    "status_http": 401,
+    "status_text": "Unauthorized",
+    "response_headers": [
+      {
+        "key": "Host",
+        "value": "127.0.0.1:8011"
+      },
+      {
+        "key": "Connection",
+        "value": "close"
+      },
+      {
+        "key": "X-Powered-By",
+        "value": "PHP/8.3.33"
+      },
+      {
+        "key": "Cache-Control",
+        "value": "no-cache, private"
+      },
+      {
+        "key": "Date",
+        "value": "Sat, 28 Nov 2026 13:11:12 GMT"
+      },
+      {
+        "key": "Content-Type",
+        "value": "application/json"
+      },
+      {
+        "key": "Vary",
+        "value": "Origin"
+      }
+    ],
+    "response_time_ms": 284,
+    "response_json": {
+      "message": "Unauthenticated."
+    },
+    "response_text": "{\"message\":\"Unauthenticated.\"}",
+    "response_binary": null,
+    "response_bytes": 30,
+    "response_sha256": "8031180d4d982a471ca97ef5a04e8d013d003c5c19e80d0a5f45401c4463ec27",
+    "assertions": [
+      {
+        "name": "HTTP 401",
+        "passed": true,
+        "error": null
+      }
+    ],
+    "result": "LULUS",
+    "source_collection_item": {
+      "id": "E-27",
+      "name": "E-27 /auth/me token dicabut 401",
+      "project": "praktikum_laravel_707012500122",
+      "method": "GET",
+      "url_template": "http://127.0.0.1:8011/api/auth/me",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://127.0.0.1:8011/api/auth/me",
+        "description": "Sesuai pengujian Modul 11.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{budi_token}}",
+              "type": "string"
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 401\", function () { pm.expect([401]).to.include(pm.response.code); });"
+            ]
+          }
+        }
+      ]
+    }
+  }
+]
